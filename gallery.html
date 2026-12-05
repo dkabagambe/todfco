@@ -85,7 +85,7 @@
       href="images/fav/favicon-16x16.png"
     />
   </head>
-  <body class="inner-page">
+  <body class="inner-page gallery-page">
     <!-- Header -->
     <header class="header">
       <nav class="nav" aria-label="Main navigation">
@@ -767,7 +767,7 @@
                 <span>📸 15 photos</span>
                 <span>👥 200+ volunteers</span>
               </div>
-              <a href="#" class="story-link">View Full Story →</a>
+              <a href="gallery.html?category=flood-response" class="story-link">View Flood Photos →</a>
             </div>
           </div>
 
@@ -790,7 +790,7 @@
                 <span>📸 20 photos</span>
                 <span>🎓 50 graduates</span>
               </div>
-              <a href="#" class="story-link">View Full Story →</a>
+              <a href="gallery.html?category=training" class="story-link">View Training Photos →</a>
             </div>
           </div>
 
@@ -813,7 +813,7 @@
                 <span>📸 25 photos</span>
                 <span>🌱 5 locations</span>
               </div>
-              <a href="#" class="story-link">View Full Story →</a>
+              <a href="gallery.html?category=environment" class="story-link">View Environment Photos →</a>
             </div>
           </div>
         </div>
@@ -864,10 +864,10 @@
         <div class="video-grid">
           <div class="video-item">
             <div class="video-thumbnail">
-              <img loading="lazy" decoding="async" src="images/sli4.jpeg" alt="Video thumbnail" />
-              <div class="play-button">
-                <span>▶️</span>
-              </div>
+              <video controls preload="metadata" playsinline poster="images/sli4.jpeg" aria-label="Play TODFCO community video 1">
+                <source src="images/kom1.mp4" type="video/mp4" />
+                Your browser does not support HTML video.
+              </video>
             </div>
             <div class="video-info">
               <h3>Building Resilience: Our Story</h3>
@@ -876,7 +876,7 @@
                 Division
               </p>
               <div class="video-meta">
-                <span>⏱️ 12:45</span>
+                <span>⏱️ 0:16</span>
                 <span>👁️ 2.3K views</span>
                 <span>📅 March 2026</span>
               </div>
@@ -885,10 +885,10 @@
 
           <div class="video-item">
             <div class="video-thumbnail">
-              <img loading="lazy" decoding="async" src="images/sli1.jpeg" alt="Video thumbnail" />
-              <div class="play-button">
-                <span>▶️</span>
-              </div>
+              <video controls preload="metadata" playsinline poster="images/sli1.jpeg" aria-label="Play TODFCO community video 2">
+                <source src="images/kom2.mp4" type="video/mp4" />
+                Your browser does not support HTML video.
+              </video>
             </div>
             <div class="video-info">
               <h3>Emergency Response: Real-Time Action</h3>
@@ -897,7 +897,7 @@
                 response operations
               </p>
               <div class="video-meta">
-                <span>⏱️ 8:30</span>
+                <span>⏱️ 0:24</span>
                 <span>👁️ 1.8K views</span>
                 <span>📅 February 2026</span>
               </div>
@@ -906,10 +906,10 @@
 
           <div class="video-item">
             <div class="video-thumbnail">
-              <img loading="lazy" decoding="async" src="images/sli2.jpeg" alt="Video thumbnail" />
-              <div class="play-button">
-                <span>▶️</span>
-              </div>
+              <video controls preload="metadata" playsinline poster="images/sli2.jpeg" aria-label="Play TODFCO community video 3">
+                <source src="images/kom3.mp4" type="video/mp4" />
+                Your browser does not support HTML video.
+              </video>
             </div>
             <div class="video-info">
               <h3>Community Voices: Testimonials</h3>
@@ -918,7 +918,7 @@
                 programs
               </p>
               <div class="video-meta">
-                <span>⏱️ 6:15</span>
+                <span>⏱️ 0:12</span>
                 <span>👁️ 1.2K views</span>
                 <span>📅 January 2026</span>
               </div>
@@ -1029,11 +1029,13 @@
                       type="file"
                       id="photo-upload"
                       name="photo-upload"
+                      aria-describedby="photo-upload-note"
+                      data-max-files="5"
                       multiple
                       accept="image/*"
                       required
                     />
-                    <p class="upload-note">
+                    <p class="upload-note" id="photo-upload-note" aria-live="polite">
                       You can upload up to 5 photos at once
                     </p>
                   </div>

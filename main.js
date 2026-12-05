@@ -192,6 +192,17 @@ document.addEventListener("DOMContentLoaded", function () {
       });
     });
     if (loadMore) loadMore.addEventListener("click", () => { shown += pageSize; render(); });
+
+    const requestedCategory = new URLSearchParams(window.location.search).get("category");
+    const requestedTab = buttons.find((button) => button.dataset.category === requestedCategory);
+    if (requestedTab) {
+      selectedCategory = requestedCategory;
+      buttons.forEach((button) => {
+        const active = button === requestedTab;
+        button.classList.toggle("active", active);
+        button.setAttribute("aria-pressed", String(active));
+      });
+    }
     render();
   });
 
@@ -223,6 +234,22 @@ document.addEventListener("DOMContentLoaded", function () {
   };
   amountRadios.forEach((radio) => radio.addEventListener("change", syncOneTimeAmount));
   syncOneTimeAmount();
+
+  // Enforce the photo upload limit advertised beside the gallery submission form.
+  const photoUpload = document.getElementById("photo-upload");
+  if (photoUpload) {
+    const maxFiles = Number(photoUpload.dataset.maxFiles) || 5;
+    const syncPhotoUploadValidity = () => {
+      const tooMany = photoUpload.files.length > maxFiles;
+      photoUpload.setCustomValidity(tooMany ? `Choose no more than ${maxFiles} photos.` : "");
+      const note = document.getElementById("photo-upload-note");
+      if (note) note.textContent = tooMany
+        ? `Please choose no more than ${maxFiles} photos. You selected ${photoUpload.files.length}.`
+        : `You can upload up to ${maxFiles} photos at once`;
+    };
+    photoUpload.addEventListener("change", syncPhotoUploadValidity);
+    syncPhotoUploadValidity();
+  }
 
   // Use native form validation so required checkboxes, email fields and selects
   // receive the browser's correct accessible feedback.
