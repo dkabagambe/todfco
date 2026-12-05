@@ -8433,6 +8433,7 @@ div img:not([class]):not([alt=""]) {
 }
 
 
+
 @media (max-width: 480px) {
   .footer {
     padding: 2rem 0 1.5rem;
@@ -12647,4 +12648,70 @@ body.menu-open {
   .contact-page .map-container { min-height: 240px; }
   .contact-page .contact-form .row { margin-inline: 0; }
   .contact-page .contact-form .row > [class*="col-"] { padding-inline: 0; }
+}
+
+/* Volunteer page typography, opportunity details and application form */
+.volunteer-page .volunteer-hero {
+  min-height: clamp(420px, 58vh, 640px);
+  background-image: url("images/volunteer-optimized/volunteer-hero.jpg");
+  background-position: center 42%;
+}
+.volunteer-page main > section:not(.volunteer-hero) { padding-block: clamp(3.25rem, 6vw, 5rem); }
+.volunteer-page .section-header h2 { font-size: clamp(1.75rem, 3.2vw, 2.25rem) !important; line-height: 1.2; }
+.volunteer-page .section-header p { max-width: 680px; font: 400 1rem/1.65 "Inter", sans-serif !important; }
+.volunteer-page main > section:not(.volunteer-hero) p,
+.volunteer-page main > section:not(.volunteer-hero) li { font: 400 1rem/1.65 "Inter", sans-serif !important; }
+.volunteer-page .benefit-card { border: 1px solid #e2e8f0; box-shadow: 0 10px 28px rgba(15, 23, 42, .06); }
+.volunteer-page .why-volunteer .benefit-card h3 { font-size: 1.2rem; }
+.volunteer-page .why-volunteer .benefit-card p { font-size: .95rem; }
+.volunteer-page .opportunities-grid .row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin-inline: 0; }
+.volunteer-page .opportunities-grid .row > [class*="col-"] { width: auto; max-width: none; padding-inline: 0; }
+.volunteer-page .opportunity-card { height: 100%; border-radius: 16px; }
+.volunteer-page .opportunity-header { min-height: 76px; padding: 1.25rem 1.5rem; }
+.volunteer-page .opportunity-header h3 { font-size: 1.15rem; }
+.volunteer-page .opportunity-type { flex: 0 0 auto; font-size: .7rem; letter-spacing: .06em; padding: .4rem .7rem; }
+.volunteer-page .opportunity-content { padding: 1.25rem 1.5rem 1.5rem; }
+.volunteer-page .opportunity-content > p { margin-bottom: 1rem; font-size: .95rem !important; line-height: 1.65 !important; }
+.volunteer-page .opportunity-details { flex-direction: column; gap: .35rem; margin-bottom: 1rem; color: #334155; font-size: .9rem; font-weight: 600; line-height: 1.5; }
+.volunteer-page .opportunity-tasks li { position: relative; margin: .4rem 0 !important; padding-left: 1rem; font-size: .92rem !important; line-height: 1.55 !important; list-style: none; }
+.volunteer-page .opportunity-tasks li::before { content: ""; position: absolute; left: 0; top: .65em; width: 6px; height: 6px; border-radius: 50%; background: #1d4ed8; }
+.volunteer-page .requirements-content { align-items: stretch; gap: 1.25rem; }
+.volunteer-page .requirements-list { border: 1px solid #e2e8f0; box-shadow: 0 10px 28px rgba(15, 23, 42, .05); }
+.volunteer-page .requirements-list h3 { font-size: 1.2rem; }
+.volunteer-page .requirements-list li { margin: .5rem 0; font-size: .95rem !important; }
+.volunteer-page .stories-slider { align-items: stretch; gap: 1.25rem; }
+.volunteer-page .story-item { max-width: 380px; }
+.volunteer-page .story-content { border: 1px solid #e2e8f0; border-left: 4px solid #1d4ed8; box-shadow: 0 8px 24px rgba(15, 23, 42, .04); }
+.volunteer-page .story-text h3 { font-size: 1.2rem; }
+.volunteer-page .story-role,
+.volunteer-page .story-duration { font-size: .9rem !important; }
+.volunteer-page .story-quote { font-size: .98rem !important; line-height: 1.7 !important; }
+.volunteer-page .volunteer-form-section .volunteer-form {
+  background: #fff; border: 1px solid #e2e8f0; padding: clamp(1.25rem, 3.5vw, 2.5rem);
+}
+.volunteer-page .volunteer-form .form-group { margin-bottom: 1.15rem; }
+.volunteer-page .volunteer-form .form-group label { font-size: .95rem !important; line-height: 1.45; }
+.volunteer-page .volunteer-form .form-group input,
+.volunteer-page .volunteer-form .form-group select,
+.volunteer-page .volunteer-form .form-group textarea { font: 400 1rem/1.5 "Inter", sans-serif; }
+.volunteer-page .volunteer-form .form-group textarea { min-height: 130px; }
+.volunteer-page .volunteer-form .field-note { display: block; margin-top: .4rem; color: #64748b; font-size: .82rem; line-height: 1.45; }
+.volunteer-page .volunteer-form .checkbox-group { display: flex; align-items: flex-start; gap: .75rem; }
+.volunteer-page .volunteer-form .checkbox-group input[type="checkbox"] { width: 18px; height: 18px; flex: 0 0 18px; margin: .15rem 0 0; accent-color: #1769e0; }
+.volunteer-page .volunteer-form .checkbox-group label { margin: 0; color: #475569; font-size: .9rem !important; font-weight: 400 !important; }
+.volunteer-page .volunteer-form .form-note { font-size: .9rem !important; }
+
+html { scroll-padding-top: 96px; }
+@media (max-width: 768px) {
+  html { scroll-padding-top: 112px; }
+}
+
+@media (max-width: 991px) {
+  .volunteer-page .benefit-card { height: 100%; }
+  .volunteer-page .opportunities-grid .row { grid-template-columns: 1fr; }
+}
+@media (max-width: 767px) {
+  .volunteer-page .requirements-content { display: grid; grid-template-columns: 1fr; }
+  .volunteer-page .volunteer-form .row { margin-inline: 0; }
+  .volunteer-page .volunteer-form .row > [class*="col-"] { padding-inline: 0; }
 }

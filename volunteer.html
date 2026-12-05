@@ -83,7 +83,7 @@
       href="images/fav/favicon-16x16.png"
     />
   </head>
-  <body class="inner-page">
+  <body class="inner-page volunteer-page">
     <!-- Header -->
     <header class="header">
       <nav class="nav" aria-label="Main navigation">
@@ -114,10 +114,7 @@
 
     <!-- Volunteer Hero Section -->
     <main id="main-content">
-<section
-      class="volunteer-hero"
-      style="background-image: url(&quot;images/conference/IMG_7520.JPG&quot;)"
-    >
+<section class="volunteer-hero">
       <div class="hero-overlay"></div>
       <div class="hero-content">
         <h1>Become a Volunteer</h1>
@@ -467,8 +464,13 @@
                     id="age"
                     name="age"
                     required
+                    min="16"
+                    max="120"
+                    inputmode="numeric"
+                    aria-describedby="age-note"
                     placeholder="Your age"
                   />
+                  <small id="age-note" class="field-note">Applicants aged 16–17 need parental consent.</small>
                 </div>
               </div>
               <div class="col-md-6">
