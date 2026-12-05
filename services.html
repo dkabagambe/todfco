@@ -85,7 +85,7 @@
       href="images/fav/favicon-16x16.png"
     />
   </head>
-  <body class="inner-page">
+  <body class="inner-page services-page">
     <!-- Header -->
     <header class="header">
       <nav class="nav" aria-label="Main navigation">
@@ -182,7 +182,7 @@
           </div>
           <div class="col-md-6">
             <div class="service-image">
-              <video class="hero-bg-video" autoplay muted loop playsinline>
+              <video class="hero-bg-video" autoplay muted loop playsinline preload="metadata" poster="images/potrait1.jpeg" aria-hidden="true">
                 <source src="images/kom1.mp4" type="video/mp4" />
               </video>
             </div>
@@ -668,6 +668,7 @@
 
         <!-- 4 phases -->
         <div
+          class="cycle-grid"
           style="
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -963,6 +964,7 @@
 
         <!-- Challenges & Recommendations side by side -->
         <div
+          class="cycle-summary-grid"
           style="
             display: grid;
             grid-template-columns: 1fr 1fr;
