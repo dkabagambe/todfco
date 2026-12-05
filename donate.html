@@ -83,7 +83,7 @@
       href="images/fav/favicon-16x16.png"
     />
   </head>
-  <body class="inner-page">
+  <body class="inner-page donate-page">
     <!-- Header -->
     <header class="header">
       <nav class="nav" aria-label="Main navigation">
@@ -370,6 +370,7 @@
                     id="amount-10000"
                     name="amount"
                     value="10000"
+                    required
                   />
                   <label for="amount-10000">UGX 10,000</label>
                 </div>
@@ -426,6 +427,7 @@
                   id="custom-donation-amount"
                   name="custom-amount"
                   placeholder="Enter amount"
+                  min="1000"
                 />
               </div>
             </div>
@@ -532,7 +534,7 @@
                 Complete Donation
               </button>
               <p class="security-note">
-                🔒 Your payment information is secure and encrypted
+                Use the Mobile Money or bank details above to complete your gift.
               </p>
             </div>
           </form>
@@ -611,7 +613,7 @@
     </section>
 
     <!-- Your Donation in Action -->
-    <section style="padding: 3rem 0; background: #f8fafc">
+    <section class="donation-in-action" style="padding: 3rem 0; background: #f8fafc">
       <div class="container">
         <div class="section-header">
           <h2>Your Donation in Action</h2>
@@ -621,6 +623,7 @@
           </p>
         </div>
         <div
+          class="donation-actions-grid"
           style="
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -629,6 +632,7 @@
           "
         >
           <div
+            class="donation-action-card"
             style="
               border-radius: 16px;
               overflow: hidden;
@@ -636,19 +640,12 @@
             "
           >
             <img loading="lazy" decoding="async"
-              src="images/conference/IMG_7519.JPG"
+              src="images/donate-optimized/action-01.jpg"
               alt="Community sensitization"
               style="width: 100%; height: 200px; object-fit: cover"
             />
-            <div style="padding: 1.25rem; background: #fff">
-              <h4
-                style="
-                  font-family: Inter, sans-serif;
-                  font-size: 1.5rem;
-                  margin-bottom: 0.5rem;
-                  color: #222;
-                "
-              >
+            <div class="donation-action-copy" style="padding: 1.25rem; background: #fff">
+              <h4>
                 Community Sensitization
               </h4>
               <p class="p-card">
@@ -658,6 +655,7 @@
             </div>
           </div>
           <div
+            class="donation-action-card"
             style="
               border-radius: 16px;
               overflow: hidden;
@@ -665,19 +663,12 @@
             "
           >
             <img loading="lazy" decoding="async"
-              src="images/conference/IMG_7511.JPG"
+              src="images/donate-optimized/action-02.jpg"
               alt="Flood inspections"
               style="width: 100%; height: 200px; object-fit: cover"
             />
-            <div style="padding: 1.25rem; background: #fff">
-              <h4
-                style="
-                  font-family: Inter, sans-serif;
-                  font-size: 1.5rem;
-                  margin-bottom: 0.5rem;
-                  color: #222;
-                "
-              >
+            <div class="donation-action-copy" style="padding: 1.25rem; background: #fff">
+              <h4>
                 Flood Inspections
               </h4>
               <p class="p-card">
@@ -687,6 +678,7 @@
             </div>
           </div>
           <div
+            class="donation-action-card"
             style="
               border-radius: 16px;
               overflow: hidden;
@@ -694,19 +686,12 @@
             "
           >
             <img loading="lazy" decoding="async"
-              src="images/conference/IMG_7549.JPG"
+              src="images/donate-optimized/action-03.jpg"
               alt="Capacity building"
               style="width: 100%; height: 200px; object-fit: cover"
             />
-            <div style="padding: 1.25rem; background: #fff">
-              <h4
-                style="
-                  font-family: Inter, sans-serif;
-                  font-size: 1.5rem;
-                  margin-bottom: 0.5rem;
-                  color: #222;
-                "
-              >
+            <div class="donation-action-copy" style="padding: 1.25rem; background: #fff">
+              <h4>
                 Capacity Building
               </h4>
               <p class="p-card">
@@ -716,6 +701,7 @@
             </div>
           </div>
           <div
+            class="donation-action-card"
             style="
               border-radius: 16px;
               overflow: hidden;
@@ -723,19 +709,12 @@
             "
           >
             <img loading="lazy" decoding="async"
-              src="images/conference/IMG_7527.JPG"
+              src="images/donate-optimized/action-04.jpg"
               alt="Community resilience"
               style="width: 100%; height: 200px; object-fit: cover"
             />
-            <div style="padding: 1.25rem; background: #fff">
-              <h4
-                style="
-                  font-family: Inter, sans-serif;
-                  font-size: 1.5rem;
-                  margin-bottom: 0.5rem;
-                  color: #222;
-                "
-              >
+            <div class="donation-action-copy" style="padding: 1.25rem; background: #fff">
+              <h4>
                 Building Resilience
               </h4>
               <p class="p-card">
@@ -747,6 +726,7 @@
         </div>
         <!-- Community voices on why donations matter -->
         <div
+          class="donation-voice-panel"
           style="
             background: linear-gradient(135deg, #15181f, rgb(23, 31, 41));
             border-radius: 20px;
@@ -756,6 +736,7 @@
         >
           <div style="text-align: center; margin-bottom: 2rem">
             <h3
+              class="donation-voices-heading"
               style="
                 font-family: Inter, sans-serif;
                 font-size: 2rem;
@@ -765,7 +746,7 @@
             >
               Why Your Support Matters
             </h3>
-            <p class="p-white-soft">
+            <p class="donation-voices-subtitle">
               In the words of the people of Bwaise
             </p>
           </div>
@@ -777,6 +758,7 @@
             "
           >
             <div
+              class="donation-voice-card"
               style="
                 background: rgba(255, 255, 255, 0.08);
                 border-radius: 12px;
@@ -794,7 +776,7 @@
               >
                 "
               </div>
-              <p
+              <p class="donation-quote"
                 style="
                   color: #e2e8f0;
                   font-style: italic;
@@ -806,7 +788,7 @@
                 Uganda. Every time it rains, floods cause losses that consume
                 much of our income during recovery."
               </p>
-              <p
+              <p class="donation-attribution"
                 style="
                   color: rgba(255, 255, 255, 0.5);
                   font-size: 1.5rem;
@@ -817,6 +799,7 @@
               </p>
             </div>
             <div
+              class="donation-voice-card"
               style="
                 background: rgba(255, 255, 255, 0.08);
                 border-radius: 12px;
@@ -834,7 +817,7 @@
               >
                 "
               </div>
-              <p
+              <p class="donation-quote"
                 style="
                   color: #e2e8f0;
                   font-style: italic;
@@ -846,7 +829,7 @@
                 family in our zone has an emergency plan. That knowledge is
                 priceless."
               </p>
-              <p
+              <p class="donation-attribution"
                 style="
                   color: rgba(255, 255, 255, 0.5);
                   font-size: 1.5rem;
@@ -857,6 +840,7 @@
               </p>
             </div>
             <div
+              class="donation-voice-card"
               style="
                 background: rgba(255, 255, 255, 0.08);
                 border-radius: 12px;
@@ -874,7 +858,7 @@
               >
                 "
               </div>
-              <p
+              <p class="donation-quote"
                 style="
                   color: #e2e8f0;
                   font-style: italic;
@@ -885,7 +869,7 @@
                 "TODFCO's approach of working with the community rather than for
                 us has made all the difference. We own the solutions now."
               </p>
-              <p
+              <p class="donation-attribution"
                 style="
                   color: rgba(255, 255, 255, 0.5);
                   font-size: 1.5rem;
