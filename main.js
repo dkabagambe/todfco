@@ -554,7 +554,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
 // Owl Carousel for Partners
 if (window.jQuery) $(document).ready(function () {
-  $(".partners-carousel").owlCarousel({
+  const $partners = $(".partners-carousel");
+  if ($partners.children(".partner-item").length > 1) $partners.owlCarousel({
     loop: true,
     margin: 30,
     nav: true,
