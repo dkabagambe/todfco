@@ -79,6 +79,17 @@ test.describe("interactions and forms", () => {
   test("home hero advances with its controls", async ({ page }) => {
     await page.goto("index.html", { waitUntil: "domcontentloaded" });
     const slides = page.locator(".hero-slide");
+    const alignment = await page.locator(".slide-content").first().evaluate((element) => {
+      const rect = element.getBoundingClientRect();
+      return {
+        container: getComputedStyle(element).textAlign,
+        heading: getComputedStyle(element.querySelector("h1")).textAlign,
+        centerOffset: Math.abs((rect.left + rect.right) / 2 - innerWidth / 2),
+      };
+    });
+    expect(alignment.container).toBe("center");
+    expect(alignment.heading).toBe("center");
+    expect(alignment.centerOffset).toBeLessThan(2);
     const before = await slides.evaluateAll((nodes) => nodes.findIndex((node) => node.classList.contains("active")));
     await page.getByRole("button", { name: /next slide/i }).click();
     const after = await slides.evaluateAll((nodes) => nodes.findIndex((node) => node.classList.contains("active")));
