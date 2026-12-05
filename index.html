@@ -4,10 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Home | TODFCO - Together for Disaster Free Communities</title>
+    <meta name="description" content="Home - Together for Disaster Free Communities, a community organization strengthening disaster resilience in Kawempe Division, Kampala, Uganda." />
+    <meta name="theme-color" content="#102a43" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300..700&family=EB+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Pirata+One&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
@@ -19,10 +21,6 @@
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
     />
     <link
       rel="apple-touch-icon"
@@ -95,20 +93,21 @@
     />
   </head>
   <body class="home-page">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <!-- Header -->
     <header class="header">
-      <nav class="nav">
+      <nav class="nav" aria-label="Main navigation">
         <div class="nav-container">
           <a class="navbar-brand" href="index.html">
-            <img
+            <img loading="eager" decoding="async"
               src="images/logo-modified.png"
               alt="TODFCO Logo"
               class="logo"
               title="TODFCO"
             />
           </a>
-          <div class="nav-menu">
-            <a href="index.html" class="nav-link">Home</a>
+          <div class="nav-menu" id="site-navigation">
+            <a href="index.html" class="nav-link" aria-current="page">Home</a>
             <a href="services.html" class="nav-link">Services</a>
             <a href="about.html" class="nav-link">About</a>
             <a href="contact.html" class="nav-link">Contact</a>
@@ -118,17 +117,14 @@
             <a href="gallery.html" class="nav-link">Gallery</a>
             <a href="resources.html" class="nav-link">Resources</a>
           </div>
-          <div class="hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
-          </div>
+          <button class="hamburger" type="button" aria-label="Open navigation menu" aria-controls="site-navigation" aria-expanded="false"><span></span><span></span><span></span></button>
         </div>
       </nav>
     </header>
 
     <!-- Hero Slider -->
-    <section
+    <main id="main-content">
+<section
       id="home"
       style="padding: 0; margin: 0; overflow: hidden; display: block"
     >
@@ -151,7 +147,7 @@
             class="hero-slide active"
             style="position: absolute; inset: 0; width: 100%; height: 100%"
           >
-            <img
+            <img fetchpriority="high" loading="eager" decoding="async"
               src="images/sli1.jpeg"
               alt="Disaster Response"
               style="
@@ -180,7 +176,7 @@
             class="hero-slide"
             style="position: absolute; inset: 0; width: 100%; height: 100%"
           >
-            <img
+            <img loading="lazy" decoding="async"
               src="images/sli2.jpeg"
               alt="Community Volunteers"
               style="
@@ -196,7 +192,7 @@
             />
             <div class="slide-overlay">
               <div class="slide-content">
-                <h1>Disaster Risk Reduction</h1>
+                <h2>Disaster Risk Reduction</h2>
                 <p>
                   Structured community education on disaster risk identification
                   and preparedness
@@ -209,7 +205,7 @@
             class="hero-slide"
             style="position: absolute; inset: 0; width: 100%; height: 100%"
           >
-            <img
+            <img loading="lazy" decoding="async"
               src="images/conference/IMG_7506.JPG"
               alt="Training Programs"
               style="
@@ -225,7 +221,7 @@
             />
             <div class="slide-overlay">
               <div class="slide-content">
-                <h1>Community Capacity Building</h1>
+                <h2>Community Capacity Building</h2>
                 <p>
                   Strengthening community capabilities to respond effectively to
                   disasters
@@ -238,7 +234,7 @@
             class="hero-slide"
             style="position: absolute; inset: 0; width: 100%; height: 100%"
           >
-            <img
+            <img loading="lazy" decoding="async"
               src="images/sli4.jpeg"
               alt="Emergency Response"
               style="
@@ -254,12 +250,12 @@
             />
             <div class="slide-overlay">
               <div class="slide-content">
-                <h1>Emergency Response</h1>
+                <h2>Emergency Response</h2>
                 <p>
                   Rapid and coordinated response to disaster events to minimize
                   loss of life and property
                 </p>
-                <a href="#contact" class="btn-slider">Support Us</a>
+                <a href="donate.html" class="btn-slider">Support Us</a>
               </div>
             </div>
           </div>
@@ -267,7 +263,7 @@
             class="hero-slide"
             style="position: absolute; inset: 0; width: 100%; height: 100%"
           >
-            <img
+            <img loading="lazy" decoding="async"
               src="images/conference/IMG_7520.JPG"
               alt="Recovery and Rehabilitation"
               style="
@@ -283,12 +279,12 @@
             />
             <div class="slide-overlay">
               <div class="slide-content">
-                <h1>Recovery and Rehabilitation</h1>
+                <h2>Recovery and Rehabilitation</h2>
                 <p>
                   Supporting communities in rebuilding and recovering after
                   disasters for long-term sustainability
                 </p>
-                <a href="#contact" class="btn-slider">Partner With Us</a>
+                <a href="contact.html" class="btn-slider">Partner With Us</a>
               </div>
             </div>
           </div>
@@ -305,9 +301,9 @@
     <section class="site-name-highlight">
       <div class="container">
         <div class="site-name-inner">
-          <h1 class="site-name-title">
+          <h2 class="site-name-title">
             Together for Disaster Free Communities (TODFCO)
-          </h1>
+          </h2>
           <p class="site-name-tagline">
             We are a community Based organization in Kawempe Division, Kampala -
             building safer, flood-resilient neighbourhoods through preparedness,
@@ -351,8 +347,7 @@
     </section>
 
     <!-- Main Content -->
-    <main>
-      <!-- Quick Introduction -->
+          <!-- Quick Introduction -->
       <section class="quick-intro">
         <div class="container">
           <div class="row">
@@ -379,7 +374,7 @@
             </div>
             <div class="col-md-6">
               <div class="intro-image animate-slideInRight">
-                <img
+                <img loading="lazy" decoding="async"
                   src="images/WhatsApp Image 2026-04-27 at 7.48.40 PM (1).jpeg"
                   alt="Flooded Bwaise community and volunteers helping residents"
                 />
@@ -486,7 +481,7 @@
                   Monthly drainage clearing campaigns to remove plastic waste,
                   silt, and debris blocking water channels.
                 </p>
-                <img
+                <img loading="lazy" decoding="async"
                   src="images/conference/IMG_7514.JPG"
                   alt="Drainage clearing"
                 />
@@ -505,7 +500,7 @@
                   Raising doorsteps, using sandbags, elevating household items,
                   and improving rainwater diversion.
                 </p>
-                <img
+                <img loading="lazy" decoding="async"
                   src="images/conference/IMG_7517.JPG"
                   alt="Flood protection measures"
                 />
@@ -524,7 +519,7 @@
                   Localized early warning using mobile networks, notice boards,
                   and community leaders for timely alerts.
                 </p>
-                <img
+                <img loading="lazy" decoding="async"
                   src="images/conference/IMG_7509.JPG"
                   alt="Community meeting"
                 />
@@ -543,7 +538,7 @@
                   Regular workshops on flood risk mapping, evacuation
                   procedures, first aid, and emergency response.
                 </p>
-                <img
+                <img loading="lazy" decoding="async"
                   src="images/conference/IMG_7511.JPG"
                   alt="Training workshop"
                 />
@@ -564,7 +559,7 @@
             <div class="col-md-6">
               <div class="program-card">
                 <div class="program-image">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src="images/WhatsApp Image 2026-04-27 at 7.48.40 PM.jpeg"
                     alt="Disaster Risk Reduction"
                   />
@@ -582,7 +577,7 @@
             <div class="col-md-6">
               <div class="program-card">
                 <div class="program-image">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src="images/WhatsApp Image 2026-04-27 at 7.48.39 PM.jpeg"
                     alt="Flood Preparedness"
                   />
@@ -600,7 +595,7 @@
             <div class="col-md-6">
               <div class="program-card">
                 <div class="program-image">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src="images/conference/IMG_7532.JPG"
                     alt="Climate Protection"
                   />
@@ -618,7 +613,7 @@
             <div class="col-md-6">
               <div class="program-card">
                 <div class="program-image">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src="images/conference/IMG_7582.JPG"
                     alt="Community Capacity Building"
                   />
@@ -654,7 +649,7 @@
                   strategies through workshops and outreach.
                 </p>
                 <div class="gallery-item">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src="images/WhatsApp Image 2026-04-27 at 7.48.38 PM.jpeg"
                     alt="Training workshop"
                   />
@@ -670,7 +665,7 @@
                   interventions and allocate resources effectively.
                 </p>
                 <div class="gallery-item">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src="images/WhatsApp Image 2026-04-24 at 9.30.18 AM.jpeg"
                     alt="Community meeting"
                   />
@@ -686,7 +681,7 @@
                   training, emergency response drills, and skill development.
                 </p>
                 <div class="gallery-item">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src="images/WhatsApp Image 2026-04-24 at 9.30.10 AM.jpeg"
                     alt="Volunteers training"
                   />
@@ -702,7 +697,7 @@
                   affected communities during disaster events.
                 </p>
                 <div class="gallery-item">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src="images/conference/IMG_7549.JPG"
                     alt="Flood response"
                   />
@@ -718,7 +713,7 @@
                   strengthening resilience for future disasters.
                 </p>
                 <div class="gallery-item">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src="images/WhatsApp Image 2026-04-24 at 9.30.39 AM.jpeg"
                     alt="Community recovery"
                   />
@@ -761,7 +756,7 @@
                   Improving Komera drainage and emptying for children's safety
                 </li>
               </ul>
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/conference/IMG_7552.JPG"
                 alt="Mitigation activities in Bwaise"
                 class="cycle-card-img"
@@ -781,7 +776,7 @@
                   Using timber supplements (Mukoko) to reinforce structures
                 </li>
               </ul>
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/conference/IMG_7542.JPG"
                 alt="Preparedness measures in Bwaise"
                 class="cycle-card-img"
@@ -804,7 +799,7 @@
                   vulnerable
                 </li>
               </ul>
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/conference/IMG_7604.JPG"
                 alt="Flood response in Bwaise"
                 class="cycle-card-img"
@@ -821,7 +816,7 @@
                 <li>Widening drainage channels to prevent future flooding</li>
                 <li>Rebuilding and reinforcing flood-damaged structures</li>
               </ul>
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/conference/IMG_7506.JPG"
                 alt="Recovery work in Bwaise"
                 class="cycle-card-img"
@@ -873,7 +868,7 @@
           </div>
           <div class="engagement-grid">
             <div class="engagement-card">
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/conference/IMG_7633.JPG"
                 alt="Stakeholder engagement"
               />
@@ -883,7 +878,7 @@
               </div>
             </div>
             <div class="engagement-card">
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/conference/IMG_7541.JPG"
                 alt="Community sensitization"
               />
@@ -893,7 +888,7 @@
               </div>
             </div>
             <div class="engagement-card">
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/conference/IMG_7604.JPG"
                 alt="Youth participation"
               />
@@ -903,7 +898,7 @@
               </div>
             </div>
             <div class="engagement-card">
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/conference/IMG_7563.JPG"
                 alt="Women in disaster resilience"
               />
@@ -946,19 +941,19 @@
           <div class="row assessment-row">
             <div class="col-md-6">
               <div class="assessment-photo-grid">
-                <img
+                <img loading="lazy" decoding="async"
                   src="images/conference/IMG_7544.JPG"
                   alt="Field inspection"
                 />
-                <img
+                <img loading="lazy" decoding="async"
                   src="images/conference/IMG_7547.JPG"
                   alt="Flood zone assessment"
                 />
-                <img
+                <img loading="lazy" decoding="async"
                   src="images/conference/IMG_7548.JPG"
                   alt="Community flood inspection"
                 />
-                <img
+                <img loading="lazy" decoding="async"
                   src="images/conference/IMG_7550.JPG"
                   alt="Drainage assessment"
                 />
@@ -1276,13 +1271,13 @@
           <div class="partners-carousel owl-carousel">
             <div class="partner-item">
               <div class="partner-logo">
-                <img src="images/Logo_02.png" alt="Kea logo" />
+                <img loading="lazy" decoding="async" src="images/Logo_02.png" alt="Kea logo" />
               </div>
             </div>
 
             <div class="partner-item">
               <div class="partner-logo">
-                <img src="images/Logo_02.png" alt="Kea logo" />
+                <img loading="lazy" decoding="async" src="images/Logo_02.png" alt="Kea logo" />
               </div>
             </div>
           </div>
@@ -1397,7 +1392,7 @@
             <h4>Programs</h4>
             <ul class="footer-links">
               <li>
-                <a href="services.html#disaster-risk"></a>
+                <a href="services.html#disaster-risk">Disaster Risk Reduction</a>
               </li>
               <li>
                 <a href="services.html#flood-prepared">Flood Preparedness</a>
@@ -1526,40 +1521,9 @@
         />
       </svg>
     </a>
-
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <!-- Owl Carousel JS -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
     <script src="main.js"></script>
-    <script>
-      // Hamburger menu – standalone, runs after everything else
-      (function () {
-        var btn = document.querySelector(".hamburger");
-        var menu = document.querySelector(".nav-menu");
-        if (!btn || !menu) return;
-        btn.addEventListener("click", function (e) {
-          e.stopPropagation();
-          var open = menu.classList.toggle("active");
-          btn.classList.toggle("active", open);
-          document.body.style.overflow = open ? "hidden" : "";
-        });
-        document.addEventListener("click", function (e) {
-          if (!menu.classList.contains("active")) return;
-          if (!menu.contains(e.target) && !btn.contains(e.target)) {
-            menu.classList.remove("active");
-            btn.classList.remove("active");
-            document.body.style.overflow = "";
-          }
-        });
-        menu.querySelectorAll("a").forEach(function (a) {
-          a.addEventListener("click", function () {
-            menu.classList.remove("active");
-            btn.classList.remove("active");
-            document.body.style.overflow = "";
-          });
-        });
-      })();
-    </script>
   </body>
 </html>

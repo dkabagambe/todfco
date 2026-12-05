@@ -4,16 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Donate | TODFCO - Together for Disaster Free Communities</title>
+    <meta name="description" content="Donate - Together for Disaster Free Communities, a community organization strengthening disaster resilience in Kawempe Division, Kampala, Uganda." />
+    <meta name="theme-color" content="#102a43" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300..700&family=EB+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Pirata+One&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
     />
     <link
       rel="apple-touch-icon"
@@ -86,40 +84,38 @@
     />
   </head>
   <body class="inner-page">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <!-- Header -->
     <header class="header">
-      <nav class="nav">
+      <nav class="nav" aria-label="Main navigation">
         <div class="nav-container">
           <a class="navbar-brand" href="index.html">
-            <img
+            <img loading="eager" decoding="async"
               src="images/logo-modified.png"
               alt="TODFCO Logo"
               class="logo"
               title="TODFCO"
             />
           </a>
-          <div class="nav-menu">
+          <div class="nav-menu" id="site-navigation">
             <a href="index.html" class="nav-link">Home</a>
             <a href="services.html" class="nav-link">Services</a>
             <a href="about.html" class="nav-link">About</a>
             <a href="contact.html" class="nav-link">Contact</a>
             <a href="volunteer.html" class="nav-link">Volunteer</a>
-            <a href="donate.html" class="nav-link active">Donate</a>
+            <a href="donate.html" class="nav-link active" aria-current="page">Donate</a>
             <a href="blog.html" class="nav-link">Blog</a>
             <a href="gallery.html" class="nav-link">Gallery</a>
             <a href="resources.html" class="nav-link">Resources</a>
           </div>
-          <div class="hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
-          </div>
+          <button class="hamburger" type="button" aria-label="Open navigation menu" aria-controls="site-navigation" aria-expanded="false"><span></span><span></span><span></span></button>
         </div>
       </nav>
     </header>
 
     <!-- Donate Hero Section -->
-    <section class="donate-hero">
+    <main id="main-content">
+<section class="donate-hero">
       <div class="hero-overlay"></div>
       <div class="hero-content">
         <h1>Support Disaster Resilience</h1>
@@ -640,7 +636,7 @@
               box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
             "
           >
-            <img
+            <img loading="lazy" decoding="async"
               src="images/conference/IMG_7519.JPG"
               alt="Community sensitization"
               style="width: 100%; height: 200px; object-fit: cover"
@@ -648,7 +644,7 @@
             <div style="padding: 1.25rem; background: #fff">
               <h4
                 style="
-                  font-family: &quot;Cormorant Garamond&quot;, serif;
+                  font-family: Inter, sans-serif;
                   font-size: 1.5rem;
                   margin-bottom: 0.5rem;
                   color: #222;
@@ -669,7 +665,7 @@
               box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
             "
           >
-            <img
+            <img loading="lazy" decoding="async"
               src="images/conference/IMG_7511.JPG"
               alt="Flood inspections"
               style="width: 100%; height: 200px; object-fit: cover"
@@ -677,7 +673,7 @@
             <div style="padding: 1.25rem; background: #fff">
               <h4
                 style="
-                  font-family: &quot;Cormorant Garamond&quot;, serif;
+                  font-family: Inter, sans-serif;
                   font-size: 1.5rem;
                   margin-bottom: 0.5rem;
                   color: #222;
@@ -698,7 +694,7 @@
               box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
             "
           >
-            <img
+            <img loading="lazy" decoding="async"
               src="images/conference/IMG_7549.JPG"
               alt="Capacity building"
               style="width: 100%; height: 200px; object-fit: cover"
@@ -706,7 +702,7 @@
             <div style="padding: 1.25rem; background: #fff">
               <h4
                 style="
-                  font-family: &quot;Cormorant Garamond&quot;, serif;
+                  font-family: Inter, sans-serif;
                   font-size: 1.5rem;
                   margin-bottom: 0.5rem;
                   color: #222;
@@ -727,7 +723,7 @@
               box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
             "
           >
-            <img
+            <img loading="lazy" decoding="async"
               src="images/conference/IMG_7527.JPG"
               alt="Community resilience"
               style="width: 100%; height: 200px; object-fit: cover"
@@ -735,7 +731,7 @@
             <div style="padding: 1.25rem; background: #fff">
               <h4
                 style="
-                  font-family: &quot;Cormorant Garamond&quot;, serif;
+                  font-family: Inter, sans-serif;
                   font-size: 1.5rem;
                   margin-bottom: 0.5rem;
                   color: #222;
@@ -762,7 +758,7 @@
           <div style="text-align: center; margin-bottom: 2rem">
             <h3
               style="
-                font-family: &quot;Cormorant Garamond&quot;, serif;
+                font-family: Inter, sans-serif;
                 font-size: 2rem;
                 color: #fff;
                 margin-bottom: 0.5rem;
@@ -907,7 +903,8 @@
 
     <!-- Footer -->
 
-    <footer class="footer">
+    </main>
+<footer class="footer">
       <div class="container">
         <div class="footer-content">
           <div class="footer-section">
@@ -1111,36 +1108,6 @@
         />
       </svg>
     </a>
-
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script src="main.js"></script>
-    <script>
-      (function () {
-        var btn = document.querySelector(".hamburger");
-        var menu = document.querySelector(".nav-menu");
-        if (!btn || !menu) return;
-        btn.addEventListener("click", function (e) {
-          e.stopPropagation();
-          var open = menu.classList.toggle("active");
-          btn.classList.toggle("active", open);
-          document.body.style.overflow = open ? "hidden" : "";
-        });
-        document.addEventListener("click", function (e) {
-          if (!menu.classList.contains("active")) return;
-          if (!menu.contains(e.target) && !btn.contains(e.target)) {
-            menu.classList.remove("active");
-            btn.classList.remove("active");
-            document.body.style.overflow = "";
-          }
-        });
-        menu.querySelectorAll("a").forEach(function (a) {
-          a.addEventListener("click", function () {
-            menu.classList.remove("active");
-            btn.classList.remove("active");
-            document.body.style.overflow = "";
-          });
-        });
-      })();
-    </script>
   </body>
 </html>

@@ -20,6 +20,8 @@ document.addEventListener("DOMContentLoaded", function () {
       hamburger.classList.toggle("active");
       navMenu.classList.toggle("active");
       body.classList.toggle("menu-open");
+      hamburger.setAttribute("aria-expanded", String(navMenu.classList.contains("active")));
+      hamburger.setAttribute("aria-label", navMenu.classList.contains("active") ? "Close navigation menu" : "Open navigation menu");
     });
 
     // Close menu when clicking a nav link
@@ -28,6 +30,8 @@ document.addEventListener("DOMContentLoaded", function () {
         hamburger.classList.remove("active");
         navMenu.classList.remove("active");
         body.classList.remove("menu-open");
+        hamburger.setAttribute("aria-expanded", "false");
+        hamburger.setAttribute("aria-label", "Open navigation menu");
       });
     });
 
@@ -41,6 +45,8 @@ document.addEventListener("DOMContentLoaded", function () {
         hamburger.classList.remove("active");
         navMenu.classList.remove("active");
         body.classList.remove("menu-open");
+        hamburger.setAttribute("aria-expanded", "false");
+        hamburger.setAttribute("aria-label", "Open navigation menu");
       }
     });
 
@@ -50,63 +56,13 @@ document.addEventListener("DOMContentLoaded", function () {
         hamburger.classList.remove("active");
         navMenu.classList.remove("active");
         body.classList.remove("menu-open");
+        hamburger.setAttribute("aria-expanded", "false");
+        hamburger.setAttribute("aria-label", "Open navigation menu");
       }
     });
   }
 });
-// Initialize Swiper Slider - Exactly like greenmaidcleaners.nl
 document.addEventListener("DOMContentLoaded", function () {
-  // Swiper Configuration
-  const swiper = new Swiper(".heroSwiper", {
-    // Core settings
-    loop: true,
-    speed: 800,
-
-    // Autoplay
-    autoplay: {
-      delay: 5000,
-      disableOnInteraction: false,
-      pauseOnMouseEnter: true,
-    },
-
-    // Navigation
-    navigation: {
-      nextEl: ".swiper-button-next",
-      prevEl: ".swiper-button-prev",
-    },
-
-    // Pagination
-    pagination: {
-      el: ".swiper-pagination",
-      clickable: true,
-      dynamicBullets: false,
-    },
-
-    // Effects
-    effect: "slide",
-    fadeEffect: {
-      crossFade: false,
-    },
-
-    // Touch
-    allowTouchMove: true,
-    touchRatio: 1,
-    touchAngle: 45,
-
-    // Keyboard
-    keyboard: {
-      enabled: true,
-      onlyInViewport: true,
-    },
-
-    // Mousewheel
-    mousewheel: {
-      forceToAxis: true,
-      sensitivity: 1,
-      eventsTarget: ".swiper",
-    },
-  });
-
   // Enhanced Scroll Animations
   const observerOptions = {
     threshold: 0.1,
@@ -135,6 +91,7 @@ document.addEventListener("DOMContentLoaded", function () {
   let lastScroll = 0;
   window.addEventListener("scroll", () => {
     const header = document.querySelector(".header");
+    if (!header) return;
     const currentScroll = window.pageYOffset;
 
     if (currentScroll > 100) {
@@ -196,95 +153,86 @@ document.addEventListener("DOMContentLoaded", function () {
     counterObserver.observe(counter);
   });
 
-  // Gallery lightbox effect
-  const galleryItems = document.querySelectorAll(".gallery-item");
-  const lightbox = document.createElement("div");
-  lightbox.className = "gallery-lightbox";
-  lightbox.innerHTML =
-    '<div class="lightbox-content"><img src="" alt=""><button class="lightbox-close">&times;</button></div>';
-  document.body.appendChild(lightbox);
+  // Category filters shared by the blog and photo gallery.
+  document.querySelectorAll(".category-tabs").forEach((tabs) => {
+    const buttons = [...tabs.querySelectorAll(".category-tab")];
+    const section = tabs.closest("section")?.nextElementSibling;
+    const items = section?.querySelectorAll(".blog-post, .gallery-item");
+    if (!items?.length) return;
+    const blog = items[0].classList.contains("blog-post");
+    const loadMore = blog ? section.querySelector(".load-more-btn") : null;
+    const pageSize = 6;
+    let selectedCategory = "all";
+    let shown = pageSize;
 
-  const lightboxImg = lightbox.querySelector("img");
-  const lightboxClose = lightbox.querySelector(".lightbox-close");
+    const render = () => {
+      const matches = [...items].filter((item) => selectedCategory === "all" || item.dataset.category === selectedCategory);
+      [...items].forEach((item) => {
+        const index = matches.indexOf(item);
+        item.hidden = index === -1 || (blog && index >= shown);
+      });
+      if (loadMore) {
+        loadMore.hidden = selectedCategory !== "all" || matches.length <= shown;
+        loadMore.textContent = shown >= matches.length ? "All posts shown" : "Load More Posts";
+        loadMore.disabled = shown >= matches.length;
+      }
+    };
 
-  galleryItems.forEach((item) => {
-    item.addEventListener("click", () => {
-      const img = item.querySelector("img");
-      lightboxImg.src = img.src;
-      lightboxImg.alt = img.alt;
-      lightbox.classList.add("active");
-      document.body.style.overflow = "hidden";
+    buttons.forEach((button) => {
+      button.setAttribute("aria-pressed", String(button.classList.contains("active")));
+      button.addEventListener("click", () => {
+        selectedCategory = button.dataset.category || "all";
+        shown = pageSize;
+        buttons.forEach((tab) => {
+          const active = tab === button;
+          tab.classList.toggle("active", active);
+          tab.setAttribute("aria-pressed", String(active));
+        });
+        render();
+      });
     });
+    if (loadMore) loadMore.addEventListener("click", () => { shown += pageSize; render(); });
+    render();
   });
 
-  const closeLightbox = () => {
-    lightbox.classList.remove("active");
-    document.body.style.overflow = "";
+  // Reveal and validate custom gift amounts only when selected.
+  const customAmountSelect = document.getElementById("monthly-amount");
+  const customAmountGroup = document.getElementById("custom-amount-group");
+  const customAmountInput = document.getElementById("custom-amount");
+  if (customAmountSelect && customAmountGroup && customAmountInput) {
+    const syncCustomAmount = () => {
+      const custom = customAmountSelect.value === "other";
+      customAmountGroup.hidden = !custom;
+      customAmountGroup.style.display = custom ? "" : "none";
+      customAmountInput.required = custom;
+    };
+    customAmountSelect.addEventListener("change", syncCustomAmount);
+    syncCustomAmount();
+  }
+  const oneTimeForm = document.getElementById("donationForm");
+  const customGift = document.querySelector(".custom-amount-input");
+  const amountRadios = document.querySelectorAll('input[name="amount"]');
+  const customRadio = [...amountRadios].find((radio) => radio.value === "other");
+  const customGiftInput = customGift?.querySelector("input");
+  const syncOneTimeAmount = () => {
+    if (!customGift || !customRadio || !customGiftInput) return;
+    const custom = customRadio.checked;
+    customGift.hidden = !custom;
+    customGift.style.display = custom ? "" : "none";
+    customGiftInput.required = custom;
   };
+  amountRadios.forEach((radio) => radio.addEventListener("change", syncOneTimeAmount));
+  syncOneTimeAmount();
 
-  lightboxClose.addEventListener("click", closeLightbox);
-  lightbox.addEventListener("click", (e) => {
-    if (e.target === lightbox) {
-      closeLightbox();
-    }
-  });
-
-  // Form validation enhancement
+  // Use native form validation so required checkboxes, email fields and selects
+  // receive the browser's correct accessible feedback.
   const forms = document.querySelectorAll("form");
   forms.forEach((form) => {
     form.addEventListener("submit", (e) => {
-      let isValid = true;
-      const requiredFields = form.querySelectorAll("[required]");
-
-      requiredFields.forEach((field) => {
-        if (!field.value.trim()) {
-          field.classList.add("error");
-          isValid = false;
-        } else {
-          field.classList.remove("error");
-        }
-      });
-
-      if (!isValid) {
+      if (!form.checkValidity()) {
         e.preventDefault();
-        // Show error message
-        const errorMsg = document.createElement("div");
-        errorMsg.className = "form-error";
-        errorMsg.textContent = "Please fill in all required fields.";
-        errorMsg.style.cssText =
-          "color: #ef4444; margin-top: 1rem; text-align: center;";
-        form.appendChild(errorMsg);
-        setTimeout(() => errorMsg.remove(), 3000);
+        form.reportValidity();
       }
-    });
-  });
-
-  // Add loading states to buttons
-  const buttons = document.querySelectorAll(".cta-button");
-  buttons.forEach((button) => {
-    button.addEventListener("click", function () {
-      if (!this.classList.contains("loading")) {
-        this.classList.add("loading");
-        this.disabled = true;
-        this.innerHTML = '<span class="spinner"></span> Loading...';
-
-        // Simulate loading (remove in production)
-        setTimeout(() => {
-          this.classList.remove("loading");
-          this.disabled = false;
-          this.innerHTML = this.getAttribute("data-original-text") || "Submit";
-        }, 2000);
-      }
-    });
-  });
-
-  // Parallax effect for hero sections
-  const parallaxElements = document.querySelectorAll(".hero-content");
-  window.addEventListener("scroll", () => {
-    const scrolled = window.pageYOffset;
-    parallaxElements.forEach((element) => {
-      const speed = 0.5;
-      element.style.transform = `translateY(${scrolled * speed}px)`;
     });
   });
 
@@ -302,27 +250,38 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
-  // FAQ accordion (resources page)
-  document.querySelectorAll(".faq-header").forEach((header) => {
-    header.addEventListener("click", () => {
-      const faqItem = header.closest(".faq-item");
-      const wasActive = faqItem.classList.contains("active");
-      document
-        .querySelectorAll(".faq-item")
-        .forEach((item) => item.classList.remove("active"));
-      if (!wasActive) faqItem.classList.add("active");
-    });
-  });
-
-  // Governance accordion (about page)
-  document.querySelectorAll(".accordion-header").forEach((header) => {
-    header.addEventListener("click", () => {
-      const accordionItem = header.closest(".accordion-item");
-      const wasActive = accordionItem.classList.contains("active");
-      document
-        .querySelectorAll(".accordion-item")
-        .forEach((item) => item.classList.remove("active"));
-      if (!wasActive) accordionItem.classList.add("active");
+  // Accessible keyboard and pointer interaction for the site accordions.
+  [
+    [".faq-header", ".faq-item"],
+    [".accordion-header", ".accordion-item"],
+  ].forEach(([headerSelector, itemSelector]) => {
+    const headers = document.querySelectorAll(headerSelector);
+    headers.forEach((header, index) => {
+      const item = header.closest(itemSelector);
+      if (!item) return;
+      const panel = item.querySelector(":scope > :not(.faq-header):not(.accordion-header)");
+      if (panel && !panel.id) panel.id = `${itemSelector.slice(1)}-panel-${index + 1}`;
+      header.setAttribute("role", "button");
+      header.setAttribute("tabindex", "0");
+      if (panel) header.setAttribute("aria-controls", panel.id);
+      const toggle = () => {
+        const opening = !item.classList.contains("active");
+        document.querySelectorAll(itemSelector).forEach((other) => {
+          other.classList.remove("active");
+          const otherHeader = other.querySelector(headerSelector);
+          if (otherHeader) otherHeader.setAttribute("aria-expanded", "false");
+        });
+        if (opening) item.classList.add("active");
+        header.setAttribute("aria-expanded", String(opening));
+      };
+      header.setAttribute("aria-expanded", String(item.classList.contains("active")));
+      header.addEventListener("click", toggle);
+      header.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          toggle();
+        }
+      });
     });
   });
 
@@ -347,11 +306,14 @@ class GalleryLightbox {
     this.currentIndex = 0;
     this.galleryItems = [];
     this.isOpen = false;
+    this.activeItems = this.galleryItems;
+    this.lastFocusedElement = null;
 
     this.init();
   }
 
   init() {
+    if (!this.lightbox || !this.lightboxImage || !this.totalImagesSpan || !this.closeBtn || !this.prevBtn || !this.nextBtn) return;
     // Collect all gallery items
     this.galleryItems = Array.from(document.querySelectorAll(".gallery-item"));
 
@@ -362,15 +324,30 @@ class GalleryLightbox {
 
     // Update total images counter
     this.totalImagesSpan.textContent = this.galleryItems.length;
+    this.lightbox.setAttribute("role", "dialog");
+    this.lightbox.setAttribute("aria-modal", "true");
+    this.lightbox.setAttribute("aria-label", "Photo gallery viewer");
+    this.lightbox.setAttribute("tabindex", "-1");
 
     // Add click handlers to gallery items
     this.galleryItems.forEach((item, index) => {
       item.style.cursor = "pointer";
+      item.setAttribute("role", "button");
+      item.setAttribute("tabindex", "0");
+      item.setAttribute("aria-label", `View ${item.querySelector("img")?.alt || `photo ${index + 1}`}`);
       item.addEventListener("click", (e) => {
         e.preventDefault();
         e.stopPropagation();
-        this.currentIndex = index;
+        this.activeItems = this.galleryItems.filter((galleryItem) => !galleryItem.hidden);
+        this.currentIndex = this.activeItems.indexOf(item);
+        this.lastFocusedElement = item;
         this.openLightbox();
+      });
+      item.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          item.click();
+        }
       });
     });
 
@@ -425,6 +402,7 @@ class GalleryLightbox {
     this.isOpen = true;
     this.lightbox.classList.add("active");
     document.body.style.overflow = "hidden";
+    this.closeBtn.focus();
     this.loadImage(this.currentIndex);
   }
 
@@ -432,10 +410,11 @@ class GalleryLightbox {
     this.isOpen = false;
     this.lightbox.classList.remove("active");
     document.body.style.overflow = "";
+    this.lastFocusedElement?.focus();
   }
 
   loadImage(index) {
-    const item = this.galleryItems[index];
+    const item = this.activeItems[index];
     if (!item) return;
 
     // Show loading
@@ -455,6 +434,7 @@ class GalleryLightbox {
       this.lightboxDescription.textContent = description;
       this.lightboxDate.textContent = date;
       this.currentImageSpan.textContent = index + 1;
+      this.totalImagesSpan.textContent = this.activeItems.length;
 
       // Hide loading, show image
       this.loading.style.display = "none";
@@ -474,8 +454,8 @@ class GalleryLightbox {
 
     // Wrap around
     if (this.currentIndex < 0) {
-      this.currentIndex = this.galleryItems.length - 1;
-    } else if (this.currentIndex >= this.galleryItems.length) {
+      this.currentIndex = this.activeItems.length - 1;
+    } else if (this.currentIndex >= this.activeItems.length) {
       this.currentIndex = 0;
     }
 
@@ -529,7 +509,7 @@ document.addEventListener("DOMContentLoaded", () => {
 document.addEventListener("DOMContentLoaded", function () {
   const slides = document.querySelectorAll(".hero-slide");
   const dotsContainer = document.querySelector(".slider-dots");
-  if (!slides.length) return;
+  if (!slides.length || !dotsContainer) return;
 
   let current = 0;
   let timer;
@@ -573,7 +553,7 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 // Owl Carousel for Partners
-$(document).ready(function () {
+if (window.jQuery) $(document).ready(function () {
   $(".partners-carousel").owlCarousel({
     loop: true,
     margin: 30,
@@ -611,27 +591,4 @@ $(document).ready(function () {
       },
     },
   });
-});
-
-
-// ── Accordion event delegation (works on all pages, no timing issues) ──
-document.addEventListener("click", function (e) {
-  // FAQ accordion (.faq-header)
-  const faqHeader = e.target.closest(".faq-header");
-  if (faqHeader) {
-    const faqItem = faqHeader.closest(".faq-item");
-    const wasActive = faqItem.classList.contains("active");
-    document.querySelectorAll(".faq-item").forEach((item) => item.classList.remove("active"));
-    if (!wasActive) faqItem.classList.add("active");
-    return;
-  }
-
-  // Governance accordion (.accordion-header)
-  const accHeader = e.target.closest(".accordion-header");
-  if (accHeader) {
-    const accItem = accHeader.closest(".accordion-item");
-    const wasActive = accItem.classList.contains("active");
-    document.querySelectorAll(".accordion-item").forEach((item) => item.classList.remove("active"));
-    if (!wasActive) accItem.classList.add("active");
-  }
 });

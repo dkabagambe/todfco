@@ -6,16 +6,14 @@
     <title>
       Our Services | TODFCO - Together for Disaster Free Communities
     </title>
+    <meta name="description" content="Our Services - Together for Disaster Free Communities, a community organization strengthening disaster resilience in Kawempe Division, Kampala, Uganda." />
+    <meta name="theme-color" content="#102a43" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300..700&family=EB+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Pirata+One&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
     />
     <link
       rel="apple-touch-icon"
@@ -88,21 +86,22 @@
     />
   </head>
   <body class="inner-page">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <!-- Header -->
     <header class="header">
-      <nav class="nav">
+      <nav class="nav" aria-label="Main navigation">
         <div class="nav-container">
           <a class="navbar-brand" href="index.html">
-            <img
+            <img loading="eager" decoding="async"
               src="images/logo-modified.png"
               alt="TODFCO Logo"
               class="logo"
               title="TODFCO"
             />
           </a>
-          <div class="nav-menu">
+          <div class="nav-menu" id="site-navigation">
             <a href="index.html" class="nav-link">Home</a>
-            <a href="services.html" class="nav-link active">Services</a>
+            <a href="services.html" class="nav-link active" aria-current="page">Services</a>
             <a href="about.html" class="nav-link">About</a>
             <a href="contact.html" class="nav-link">Contact</a>
             <a href="volunteer.html" class="nav-link">Volunteer</a>
@@ -111,17 +110,14 @@
             <a href="gallery.html" class="nav-link">Gallery</a>
             <a href="resources.html" class="nav-link">Resources</a>
           </div>
-          <div class="hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
-          </div>
+          <button class="hamburger" type="button" aria-label="Open navigation menu" aria-controls="site-navigation" aria-expanded="false"><span></span><span></span><span></span></button>
         </div>
       </nav>
     </header>
 
     <!-- Services Hero Section -->
-    <section class="services-hero">
+    <main id="main-content">
+<section class="services-hero">
       <div class="hero-overlay"></div>
       <div class="hero-content">
         <h1>Our Services</h1>
@@ -132,7 +128,7 @@
     </section>
 
     <!-- Disaster Risk Reduction -->
-    <section class="disaster-risk-reduction">
+    <section id="disaster-risk" class="disaster-risk-reduction">
       <div class="container">
         <div class="section-header">
           <h2>Disaster Risk Reduction</h2>
@@ -197,7 +193,7 @@
     </section>
 
     <!-- Flood Preparedness -->
-    <section class="flood-preparedness">
+    <section id="flood-prepared" class="flood-preparedness">
       <div class="container">
         <div class="section-header">
           <h2>Flood Preparedness and Emergency Response</h2>
@@ -219,7 +215,7 @@
                   understanding early warning signs, and recognizing different
                   flood types in Bwaise.
                 </p>
-                <img
+                <img loading="lazy" decoding="async"
                   class="hero-bg-video"
                   src="images/potrait1.jpeg"
                   alt="Flood Risk Awareness"
@@ -237,7 +233,7 @@
                   sandbags, elevating household items, and improving rainwater
                   diversion systems.
                 </p>
-                <img
+                <img loading="lazy" decoding="async"
                   src="images/potrait2.jpeg"
                   alt="Household flood protection"
                 />
@@ -254,7 +250,7 @@
                   and emergency assembly point establishment for coordinated
                   response.
                 </p>
-                <img src="images/potrait3.jpeg" alt="Evacuation planning" />
+                <img loading="lazy" decoding="async" src="images/potrait3.jpeg" alt="Evacuation planning" />
               </div>
             </div>
           </div>
@@ -291,7 +287,7 @@
     </section>
 
     <!-- Climate & Environment -->
-    <section class="climate-environment">
+    <section id="climate-environment" class="climate-environment">
       <div class="container">
         <div class="section-header">
           <h2>Climate Change and Environmental Protection</h2>
@@ -346,7 +342,7 @@
           </div>
           <div class="col-md-6">
             <div class="climate-image">
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/WhatsApp Image 2026-04-24 at 9.30.39 AM.jpeg"
                 alt="Environmental protection activities"
               />
@@ -357,7 +353,7 @@
     </section>
 
     <!-- Community Capacity Building -->
-    <section class="capacity-building">
+    <section id="capacity-building" class="capacity-building">
       <div class="container">
         <div class="section-header">
           <h2>Community Capacity Building</h2>
@@ -371,7 +367,7 @@
             <div class="col-md-6">
               <div class="capacity-media">
                 <div class="capacity-image">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src="images/conference/IMG_7588.JPG"
                     alt="Youth volunteers training"
                   />
@@ -392,7 +388,7 @@
             <div class="col-md-6">
               <div class="capacity-media">
                 <div class="capacity-image">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src="images/conference/IMG_7508.JPG"
                     alt="Disaster drills"
                   />
@@ -410,7 +406,7 @@
             <div class="col-md-6">
               <div class="capacity-media">
                 <div class="capacity-image">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src="images/conference/IMG_7527.JPG"
                     alt="Training workshops"
                   />
@@ -428,7 +424,7 @@
             <div class="col-md-6">
               <div class="capacity-media">
                 <div class="capacity-image">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src="images/conference/IMG_7519.JPG"
                     alt="Community leadership"
                   />
@@ -449,7 +445,7 @@
     </section>
 
     <!-- Based on the whiteboard notes, here is the transcribed text organized by the sections written on the board:Main Heading & DefinitionHeading: Hazards / DISASTERSSub-heading: Disaster Management cycleQuote: "Water is life if you are not living in Bwaise"Definition: A sudden accident or natural catastrophe that causes great damage or loss of life.Technical Notes (Top Left)connecting channels were groundwidth has no issue with depth of stream of water is normally...Disaster Management Cycle (Right Side)① Mitigation (Community Sensitization)Clearing of streamsElevating the buildingsImprove Komera and emptying for the kids② PreparednessElevation of doors to the level of...Excess windows, timber supplements (Mukoto)③ ResponsePlacing animals with kids on the same bed④ RecoveryWidening channelsChallenges (Bottom Center)IllnessesSanitationNo toilets (public toilets)Poor planning3 public toiletsRecommendations / Solutions (Left Side)Establishment of council committeesSewerage from Mboogo & Kawempe HospitalSand removal from the stream BwaiseCooperation btn councilsCommunity work (Bulungi Bwansi)Ad-hoc committeesConstruction was done at citizens' cost -->
-    <section class="humanitarian-response">
+    <section id="humanitarian" class="humanitarian-response">
       <div class="container">
         <div class="section-header">
           <h2>Humanitarian Response</h2>
@@ -539,7 +535,7 @@
           <h2>Community Sensitization Activities</h2>
           <p
             style="
-              font-family: &quot;Cormorant Garamond&quot;, serif;
+              font-family: Inter, sans-serif;
               font-size: 1.3rem;
             "
           >
@@ -552,7 +548,7 @@
             <div class="intro-content">
               <h3
                 style="
-                  font-family: &quot;Cormorant Garamond&quot;, serif;
+                  font-family: Inter, sans-serif;
                   font-size: 1.4rem;
                   margin-bottom: 1rem;
                 "
@@ -561,7 +557,7 @@
               </h3>
               <p
                 style="
-                  font-family: &quot;Cormorant Garamond&quot;, serif;
+                  font-family: Inter, sans-serif;
                   font-size: 1.3rem;
                 "
               >
@@ -574,7 +570,7 @@
               <p
                 class="p-mt"
                 style="
-                  font-family: &quot;Cormorant Garamond&quot;, serif;
+                  font-family: Inter, sans-serif;
                   font-size: 1.3rem;
                 "
               >
@@ -603,7 +599,7 @@
                 gap: 0.75rem;
               "
             >
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/conference/IMG_7559.JPG"
                 alt="Sensitization session"
                 style="
@@ -613,7 +609,7 @@
                   border-radius: 12px;
                 "
               />
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/conference/IMG_7562.JPG"
                 alt="Community education"
                 style="
@@ -623,7 +619,7 @@
                   border-radius: 12px;
                 "
               />
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/conference/IMG_7558.JPG"
                 alt="Flood awareness"
                 style="
@@ -633,7 +629,7 @@
                   border-radius: 12px;
                 "
               />
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/conference/IMG_7564.JPG"
                 alt="Community engagement"
                 style="
@@ -716,7 +712,7 @@
               <h3
                 style="
                   color: #38bdf8;
-                  font-family: &quot;Cormorant Garamond&quot;, serif;
+                  font-family: Inter, sans-serif;
                   font-size: 1.4rem;
                   margin: 0;
                 "
@@ -749,7 +745,7 @@
                 Improving Komera drainage and emptying for children's safety
               </li>
             </ul>
-            <img
+            <img loading="lazy" decoding="async"
               src="images/conference/IMG_7569.JPG"
               alt="Mitigation activities"
               style="
@@ -796,7 +792,7 @@
               <h3
                 style="
                   color: #4ade80;
-                  font-family: &quot;Cormorant Garamond&quot;, serif;
+                  font-family: Inter, sans-serif;
                   font-size: 1.4rem;
                   margin: 0;
                 "
@@ -816,7 +812,7 @@
               <li>Installing excess windows for emergency exit</li>
               <li>Using timber supplements (Mukoko) to reinforce structures</li>
             </ul>
-            <img
+            <img loading="lazy" decoding="async"
               src="images/conference/IMG_7581.JPG"
               alt="Preparedness measures"
               style="
@@ -863,7 +859,7 @@
               <h3
                 style="
                   color: #fff;
-                  font-family: &quot;Cormorant Garamond&quot;, serif;
+                  font-family: Inter, sans-serif;
                   font-size: 1.4rem;
                   margin: 0;
                 "
@@ -887,7 +883,7 @@
                 Immediate community mobilisation to protect the most vulnerable
               </li>
             </ul>
-            <img
+            <img loading="lazy" decoding="async"
               src="images/conference/IMG_7632.JPG"
               alt="Flood response"
               style="
@@ -934,7 +930,7 @@
               <h3
                 style="
                   color: #fff;
-                  font-family: &quot;Cormorant Garamond&quot;, serif;
+                  font-family: Inter, sans-serif;
                   font-size: 1.4rem;
                   margin: 0;
                 "
@@ -953,7 +949,7 @@
               <li>Widening drainage channels to prevent future flooding</li>
               <li>Rebuilding and reinforcing flood-damaged structures</li>
             </ul>
-            <img
+            <img loading="lazy" decoding="async"
               src="images/conference/IMG_7626.JPG"
               alt="Recovery work"
               style="
@@ -986,7 +982,7 @@
             <h3
               style="
                 color: #fff;
-                font-family: &quot;Cormorant Garamond&quot;, serif;
+                font-family: Inter, sans-serif;
                 font-size: 1.4rem;
                 margin-bottom: 1rem;
               "
@@ -1018,7 +1014,7 @@
             <h3
               style="
                 color: #fff;
-                font-family: &quot;Cormorant Garamond&quot;, serif;
+                font-family: Inter, sans-serif;
                 font-size: 1.4rem;
                 margin-bottom: 1rem;
               "
@@ -1082,7 +1078,7 @@
               box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
             "
           >
-            <img
+            <img loading="lazy" decoding="async"
               src="images/conference/IMG_7572.JPG"
               alt="Community impact"
               style="width: 100%; height: 220px; object-fit: cover"
@@ -1101,7 +1097,7 @@
               >
               <h3
                 style="
-                  font-family: &quot;Cormorant Garamond&quot;, serif;
+                  font-family: Inter, sans-serif;
                   font-size: 1.4rem;
                   margin: 1rem 0 0.75rem;
                 "
@@ -1122,7 +1118,7 @@
               box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
             "
           >
-            <img
+            <img loading="lazy" decoding="async"
               src="images/conference/IMG_7573.JPG"
               alt="Drainage improvement"
               style="width: 100%; height: 220px; object-fit: cover"
@@ -1141,7 +1137,7 @@
               >
               <h3
                 style="
-                  font-family: &quot;Cormorant Garamond&quot;, serif;
+                  font-family: Inter, sans-serif;
                   font-size: 1.4rem;
                   margin: 1rem 0 0.75rem;
                 "
@@ -1162,7 +1158,7 @@
               box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
             "
           >
-            <img
+            <img loading="lazy" decoding="async"
               src="images/conference/IMG_7574.JPG"
               alt="Community volunteers"
               style="width: 100%; height: 220px; object-fit: cover"
@@ -1181,7 +1177,7 @@
               >
               <h3
                 style="
-                  font-family: &quot;Cormorant Garamond&quot;, serif;
+                  font-family: Inter, sans-serif;
                   font-size: 1.4rem;
                   margin: 1rem 0 0.75rem;
                 "
@@ -1200,7 +1196,8 @@
     </section>
 
     <!-- Footer -->
-    <footer class="footer">
+    </main>
+<footer class="footer">
       <div class="container">
         <div class="footer-content">
           <div class="footer-section">
@@ -1402,36 +1399,6 @@
         />
       </svg>
     </a>
-
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script src="main.js"></script>
-    <script>
-      (function () {
-        var btn = document.querySelector(".hamburger");
-        var menu = document.querySelector(".nav-menu");
-        if (!btn || !menu) return;
-        btn.addEventListener("click", function (e) {
-          e.stopPropagation();
-          var open = menu.classList.toggle("active");
-          btn.classList.toggle("active", open);
-          document.body.style.overflow = open ? "hidden" : "";
-        });
-        document.addEventListener("click", function (e) {
-          if (!menu.classList.contains("active")) return;
-          if (!menu.contains(e.target) && !btn.contains(e.target)) {
-            menu.classList.remove("active");
-            btn.classList.remove("active");
-            document.body.style.overflow = "";
-          }
-        });
-        menu.querySelectorAll("a").forEach(function (a) {
-          a.addEventListener("click", function () {
-            menu.classList.remove("active");
-            btn.classList.remove("active");
-            document.body.style.overflow = "";
-          });
-        });
-      })();
-    </script>
   </body>
 </html>

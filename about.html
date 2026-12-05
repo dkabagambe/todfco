@@ -4,16 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>About Us | TODFCO - Together for Disaster Free Communities</title>
+    <meta name="description" content="About Us - Together for Disaster Free Communities, a community organization strengthening disaster resilience in Kawempe Division, Kampala, Uganda." />
+    <meta name="theme-color" content="#102a43" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300..700&family=EB+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Pirata+One&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
     />
     <link
       rel="apple-touch-icon"
@@ -86,22 +84,23 @@
     />
   </head>
   <body class="inner-page">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <!-- Header -->
     <header class="header">
-      <nav class="nav">
+      <nav class="nav" aria-label="Main navigation">
         <div class="nav-container">
           <a class="navbar-brand" href="index.html">
-            <img
+            <img loading="eager" decoding="async"
               src="images/logo-modified.png"
               alt="TODFCO Logo"
               class="logo"
               title="TODFCO"
             />
           </a>
-          <div class="nav-menu">
+          <div class="nav-menu" id="site-navigation">
             <a href="index.html" class="nav-link">Home</a>
             <a href="services.html" class="nav-link">Services</a>
-            <a href="about.html" class="nav-link active">About</a>
+            <a href="about.html" class="nav-link active" aria-current="page">About</a>
             <a href="contact.html" class="nav-link">Contact</a>
             <a href="volunteer.html" class="nav-link">Volunteer</a>
             <a href="donate.html" class="nav-link">Donate</a>
@@ -109,17 +108,14 @@
             <a href="gallery.html" class="nav-link">Gallery</a>
             <a href="resources.html" class="nav-link">Resources</a>
           </div>
-          <div class="hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
-          </div>
+          <button class="hamburger" type="button" aria-label="Open navigation menu" aria-controls="site-navigation" aria-expanded="false"><span></span><span></span><span></span></button>
         </div>
       </nav>
     </header>
 
     <!-- About Hero Section -->
-    <section class="about-hero">
+    <main id="main-content">
+<section class="about-hero">
       <div class="hero-overlay"></div>
       <div class="hero-content">
         <h1>About TODFCO</h1>
@@ -167,7 +163,7 @@
           </div>
           <div class="col-md-6">
             <div class="intro-image">
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/Screenshot from 2026-03-19 23-49-37.png"
                 alt="TODFCO Community Engagement"
                 class="intro-image-display"
@@ -250,7 +246,7 @@
         </div>
         <div class="governance-content">
           <div class="governance-image">
-            <img src="images/sli1.jpeg" alt="Community governance meeting" />
+            <img loading="lazy" decoding="async" src="images/sli1.jpeg" alt="Community governance meeting" />
           </div>
           <div class="governance-accordion">
             <div class="accordion-item">
@@ -356,7 +352,7 @@
                 style="animation-delay: 0.1s"
               >
                 <div class="member-photo">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src="images/Ahumedi Nsamba.jpeg"
                     alt="Chief Executive Officer"
                   />
@@ -378,7 +374,7 @@
                 style="animation-delay: 0.2s"
               >
                 <div class="member-photo">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src="images/Namugambe Khadija .jpeg"
                     alt="Vice Chairperson"
                   />
@@ -400,7 +396,7 @@
                 style="animation-delay: 0.3s"
               >
                 <div class="member-photo">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src="images/Mbabazi Scola.jpeg"
                     alt="Executive Secretary"
                   />
@@ -422,7 +418,7 @@
                 style="animation-delay: 0.5s"
               >
                 <div class="member-photo">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src="images/Nicholas asiimwe.jpeg"
                     alt="Community Liaison Officer"
                   />
@@ -446,7 +442,7 @@
                 style="animation-delay: 0.5s"
               >
                 <div class="member-photo">
-                  <img src="images/Nankya Rashida.jpeg" alt="Finance Officer" />
+                  <img loading="lazy" decoding="async" src="images/Nankya Rashida.jpeg" alt="Finance Officer" />
                 </div>
                 <div class="member-info">
                   <h3>Nankya Rashida</h3>
@@ -465,7 +461,7 @@
                 style="animation-delay: 0.6s"
               >
                 <div class="member-photo">
-                  <img src="images/danielkabagambe.jpg" alt="ICT Officer" />
+                  <img loading="lazy" decoding="async" src="images/danielkabagambe.jpg" alt="ICT Officer" />
                 </div>
                 <div class="member-info">
                   <h3>Kabagambe Daniel</h3>
@@ -484,7 +480,7 @@
                 style="animation-delay: 0.7s"
               >
                 <div class="member-photo">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src="images/Nazziwa Sharifah.jpeg"
                     alt="Logistics officer"
                   />
@@ -506,7 +502,7 @@
                 style="animation-delay: 0.8s"
               >
                 <div class="member-photo">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src="images/Lwembawo Hamad.jpeg"
                     alt="Volunteer Coordinator"
                   />
@@ -545,7 +541,7 @@
             <div class="intro-content">
               <h3
                 style="
-                  font-family: &quot;Cormorant Garamond&quot;, serif;
+                  font-family: Inter, sans-serif;
                   font-size: 1.8rem;
                   margin-bottom: 1rem;
                 "
@@ -572,7 +568,7 @@
           </div>
           <div class="col-md-6">
             <div class="intro-image">
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/conference/IMG_7509.JPG"
                 alt="TODFCO flood sensitization conference in Bwaise"
                 style="
@@ -679,7 +675,7 @@
           "
         >
           <div class="gallery-item">
-            <img
+            <img loading="lazy" decoding="async"
               src="images/conference/IMG_7517.JPG"
               alt="Community sensitization"
             />
@@ -688,7 +684,7 @@
             </div>
           </div>
           <div class="gallery-item">
-            <img
+            <img loading="lazy" decoding="async"
               src="images/conference/IMG_7524.JPG"
               alt="Flood preparedness"
             />
@@ -697,7 +693,7 @@
             </div>
           </div>
           <div class="gallery-item">
-            <img
+            <img loading="lazy" decoding="async"
               src="images/conference/IMG_7566.JPG"
               alt="Community engagement"
             />
@@ -706,13 +702,13 @@
             </div>
           </div>
           <div class="gallery-item">
-            <img src="images/conference/IMG_7597.JPG" alt="Outreach program" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7597.JPG" alt="Outreach program" />
             <div class="gallery-overlay">
               <div class="overlay-content"><h3>Outreach Program</h3></div>
             </div>
           </div>
           <div class="gallery-item">
-            <img
+            <img loading="lazy" decoding="async"
               src="images/conference/IMG_7630.JPG"
               alt="Conference session"
             />
@@ -721,7 +717,7 @@
             </div>
           </div>
           <div class="gallery-item">
-            <img src="images/conference/IMG_7614.JPG" alt="Community safety" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7614.JPG" alt="Community safety" />
             <div class="gallery-overlay">
               <div class="overlay-content"><h3>Community Safety</h3></div>
             </div>
@@ -732,7 +728,7 @@
         <div class="section-header" style="margin-bottom: 2rem">
           <h3
             style="
-              font-family: &quot;Cormorant Garamond&quot;, serif;
+              font-family: Inter, sans-serif;
               font-size: 2rem;
             "
           >
@@ -792,7 +788,7 @@
                 gap: 0.75rem;
               "
             >
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/conference/IMG_7575.JPG"
                 alt="Field inspection"
                 style="
@@ -802,7 +798,7 @@
                   border-radius: 10px;
                 "
               />
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/conference/IMG_7576.JPG"
                 alt="Flood zone assessment"
                 style="
@@ -812,7 +808,7 @@
                   border-radius: 10px;
                 "
               />
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/conference/IMG_7577.JPG"
                 alt="Community assessment"
                 style="
@@ -822,7 +818,7 @@
                   border-radius: 10px;
                 "
               />
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/conference/IMG_7578.JPG"
                 alt="Drainage inspection"
                 style="
@@ -832,7 +828,7 @@
                   border-radius: 10px;
                 "
               />
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/conference/IMG_7579.JPG"
                 alt="Risk mapping"
                 style="
@@ -842,7 +838,7 @@
                   border-radius: 10px;
                 "
               />
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/conference/IMG_7581.JPG"
                 alt="Flood assessment"
                 style="
@@ -858,7 +854,7 @@
             <div class="intro-content animate-fadeInUp">
               <h3
                 style="
-                  font-family: &quot;Cormorant Garamond&quot;, serif;
+                  font-family: Inter, sans-serif;
                   font-size: 1.8rem;
                   margin-bottom: 1rem;
                 "
@@ -980,7 +976,7 @@
             <div class="intro-content animate-fadeInUp">
               <h3
                 style="
-                  font-family: &quot;Cormorant Garamond&quot;, serif;
+                  font-family: Inter, sans-serif;
                   font-size: 1.8rem;
                   margin-bottom: 1rem;
                 "
@@ -1022,7 +1018,7 @@
                 gap: 0.75rem;
               "
             >
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/conference/IMG_7590.JPG"
                 alt="Community resilience"
                 style="
@@ -1032,7 +1028,7 @@
                   border-radius: 12px;
                 "
               />
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/conference/IMG_7591.JPG"
                 alt="Building resilience"
                 style="
@@ -1042,7 +1038,7 @@
                   border-radius: 12px;
                 "
               />
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/conference/IMG_7592.JPG"
                 alt="Community strength"
                 style="
@@ -1052,7 +1048,7 @@
                   border-radius: 12px;
                 "
               />
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/conference/IMG_7593.JPG"
                 alt="Resilient Bwaise"
                 style="
@@ -1086,7 +1082,7 @@
             <div style="font-size: 2rem; margin-bottom: 0.75rem">🧠</div>
             <h4
               style="
-                font-family: &quot;Cormorant Garamond&quot;, serif;
+                font-family: Inter, sans-serif;
                 font-size: 1.5rem;
                 margin-bottom: 0.5rem;
                 color: #111;
@@ -1112,7 +1108,7 @@
             <div style="font-size: 2rem; margin-bottom: 0.75rem">🤝</div>
             <h4
               style="
-                font-family: &quot;Cormorant Garamond&quot;, serif;
+                font-family: Inter, sans-serif;
                 font-size: 1.5rem;
                 margin-bottom: 0.5rem;
                 color: #111;
@@ -1138,7 +1134,7 @@
             <div style="font-size: 2rem; margin-bottom: 0.75rem">🛠️</div>
             <h4
               style="
-                font-family: &quot;Cormorant Garamond&quot;, serif;
+                font-family: Inter, sans-serif;
                 font-size: 1.5rem;
                 margin-bottom: 0.5rem;
                 color: #111;
@@ -1164,7 +1160,7 @@
             <div style="font-size: 2rem; margin-bottom: 0.75rem">📢</div>
             <h4
               style="
-                font-family: &quot;Cormorant Garamond&quot;, serif;
+                font-family: Inter, sans-serif;
                 font-size: 1.5rem;
                 margin-bottom: 0.5rem;
                 color: #111;
@@ -1190,7 +1186,7 @@
             <div style="font-size: 2rem; margin-bottom: 0.75rem">⚡</div>
             <h4
               style="
-                font-family: &quot;Cormorant Garamond&quot;, serif;
+                font-family: Inter, sans-serif;
                 font-size: 1.5rem;
                 margin-bottom: 0.5rem;
                 color: #111;
@@ -1216,7 +1212,7 @@
         </div>
         <div class="membership-content">
           <div class="membership-image">
-            <img src="images/sli2.jpeg" alt="Community meeting" />
+            <img loading="lazy" decoding="async" src="images/sli2.jpeg" alt="Community meeting" />
           </div>
           <div class="membership-accordion">
             <div class="accordion-item">
@@ -1298,7 +1294,8 @@
     </section>
 
     <!-- Footer -->
-    <footer class="footer">
+    </main>
+<footer class="footer">
       <div class="container">
         <div class="footer-content">
           <div class="footer-section">
@@ -1516,49 +1513,6 @@
         />
       </svg>
     </a>
-
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script src="main.js"></script>
-    <script>
-      (function () {
-        var btn = document.querySelector(".hamburger");
-        var menu = document.querySelector(".nav-menu");
-        if (!btn || !menu) return;
-        btn.addEventListener("click", function (e) {
-          e.stopPropagation();
-          var open = menu.classList.toggle("active");
-          btn.classList.toggle("active", open);
-          document.body.style.overflow = open ? "hidden" : "";
-        });
-        document.addEventListener("click", function (e) {
-          if (!menu.classList.contains("active")) return;
-          if (!menu.contains(e.target) && !btn.contains(e.target)) {
-            menu.classList.remove("active");
-            btn.classList.remove("active");
-            document.body.style.overflow = "";
-          }
-        });
-        menu.querySelectorAll("a").forEach(function (a) {
-          a.addEventListener("click", function () {
-            menu.classList.remove("active");
-            btn.classList.remove("active");
-            document.body.style.overflow = "";
-          });
-        });
-      })();
-    </script>
-    <script>
-      // Governance accordion
-      document.querySelectorAll(".accordion-header").forEach(function (header) {
-        header.addEventListener("click", function () {
-          var item = header.closest(".accordion-item");
-          var isActive = item.classList.contains("active");
-          document.querySelectorAll(".accordion-item").forEach(function (i) {
-            i.classList.remove("active");
-          });
-          if (!isActive) item.classList.add("active");
-        });
-      });
-    </script>
   </body>
 </html>

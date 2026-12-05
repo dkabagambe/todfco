@@ -6,16 +6,14 @@
     <title>
       Photo Gallery | TODFCO - Together for Disaster Free Communities
     </title>
+    <meta name="description" content="Photo Gallery - Together for Disaster Free Communities, a community organization strengthening disaster resilience in Kawempe Division, Kampala, Uganda." />
+    <meta name="theme-color" content="#102a43" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300..700&family=EB+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Pirata+One&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
     />
     <link
       rel="apple-touch-icon"
@@ -88,19 +86,20 @@
     />
   </head>
   <body class="inner-page">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <!-- Header -->
     <header class="header">
-      <nav class="nav">
+      <nav class="nav" aria-label="Main navigation">
         <div class="nav-container">
           <a class="navbar-brand" href="index.html">
-            <img
+            <img loading="eager" decoding="async"
               src="images/logo-modified.png"
               alt="TODFCO Logo"
               class="logo"
               title="TODFCO"
             />
           </a>
-          <div class="nav-menu">
+          <div class="nav-menu" id="site-navigation">
             <a href="index.html" class="nav-link">Home</a>
             <a href="services.html" class="nav-link">Services</a>
             <a href="about.html" class="nav-link">About</a>
@@ -108,20 +107,17 @@
             <a href="volunteer.html" class="nav-link">Volunteer</a>
             <a href="donate.html" class="nav-link">Donate</a>
             <a href="blog.html" class="nav-link">Blog</a>
-            <a href="gallery.html" class="nav-link active">Gallery</a>
+            <a href="gallery.html" class="nav-link active" aria-current="page">Gallery</a>
             <a href="resources.html" class="nav-link">Resources</a>
           </div>
-          <div class="hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
-          </div>
+          <button class="hamburger" type="button" aria-label="Open navigation menu" aria-controls="site-navigation" aria-expanded="false"><span></span><span></span><span></span></button>
         </div>
       </nav>
     </header>
 
     <!-- Gallery Hero Section -->
-    <section class="gallery-hero">
+    <main id="main-content">
+<section class="gallery-hero">
       <div class="hero-overlay"></div>
       <div class="hero-content">
         <h1>Our Gallery</h1>
@@ -167,7 +163,7 @@
         <div class="gallery-grid">
           <!-- Conference & Outreach Images -->
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7506.JPG" alt="Community sensitization session" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7506.JPG" alt="Community sensitization session" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Community Sensitization</h3>
@@ -177,7 +173,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7509.JPG" alt="Flood awareness session" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7509.JPG" alt="Flood awareness session" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Flood Awareness Session</h3>
@@ -187,7 +183,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7511.JPG" alt="Disaster preparedness training" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7511.JPG" alt="Disaster preparedness training" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Disaster Preparedness Training</h3>
@@ -197,7 +193,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7514.JPG" alt="Flood inspection exercise" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7514.JPG" alt="Flood inspection exercise" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Flood Inspection Exercise</h3>
@@ -207,7 +203,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7517.JPG" alt="Community engagement" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7517.JPG" alt="Community engagement" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Community Engagement</h3>
@@ -217,7 +213,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7520.JPG" alt="Outreach program" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7520.JPG" alt="Outreach program" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Community Outreach</h3>
@@ -227,7 +223,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7524.JPG" alt="Flood preparedness discussion" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7524.JPG" alt="Flood preparedness discussion" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Preparedness Discussion</h3>
@@ -237,7 +233,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7530.JPG" alt="Conference session" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7530.JPG" alt="Conference session" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Conference Session</h3>
@@ -247,7 +243,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7537.JPG" alt="Community voices" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7537.JPG" alt="Community voices" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Community Voices</h3>
@@ -257,7 +253,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7549.JPG" alt="Flood response training" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7549.JPG" alt="Flood response training" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Flood Response Training</h3>
@@ -267,7 +263,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7566.JPG" alt="Safety education" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7566.JPG" alt="Safety education" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Safety Education</h3>
@@ -277,7 +273,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7580.JPG" alt="Community outreach" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7580.JPG" alt="Community outreach" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Outreach &amp; Documentation</h3>
@@ -287,7 +283,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7597.JPG" alt="Bwaise community meeting" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7597.JPG" alt="Bwaise community meeting" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Bwaise Community Meeting</h3>
@@ -297,7 +293,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7612.JPG" alt="Flood education program" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7612.JPG" alt="Flood education program" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Flood Education Program</h3>
@@ -307,7 +303,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7629.JPG" alt="Community resilience building" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7629.JPG" alt="Community resilience building" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Resilience Building</h3>
@@ -317,7 +313,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7630.JPG" alt="Closing session" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7630.JPG" alt="Closing session" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Closing Session</h3>
@@ -329,7 +325,7 @@
 
           <!-- Additional conference images -->
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7606.JPG" alt="Community awareness session" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7606.JPG" alt="Community awareness session" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Awareness Session</h3>
@@ -339,7 +335,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7607.JPG" alt="Community participation" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7607.JPG" alt="Community participation" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Community Participation</h3>
@@ -349,7 +345,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7608.JPG" alt="Flood preparedness discussion" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7608.JPG" alt="Flood preparedness discussion" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Preparedness Discussion</h3>
@@ -359,7 +355,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7609.JPG" alt="Stakeholder engagement" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7609.JPG" alt="Stakeholder engagement" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Stakeholder Engagement</h3>
@@ -369,7 +365,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7610.JPG" alt="Disaster risk reduction training" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7610.JPG" alt="Disaster risk reduction training" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Disaster Risk Reduction</h3>
@@ -379,7 +375,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7611.JPG" alt="Community sensitization" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7611.JPG" alt="Community sensitization" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Community Sensitization</h3>
@@ -389,7 +385,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7613.JPG" alt="Field inspection" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7613.JPG" alt="Field inspection" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Field Inspection</h3>
@@ -399,7 +395,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7615.JPG" alt="Community voices" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7615.JPG" alt="Community voices" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Community Voices</h3>
@@ -409,7 +405,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7616.JPG" alt="Outreach activities" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7616.JPG" alt="Outreach activities" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Outreach Activities</h3>
@@ -419,7 +415,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7617.JPG" alt="Flood awareness campaign" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7617.JPG" alt="Flood awareness campaign" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Flood Awareness Campaign</h3>
@@ -429,7 +425,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7618.JPG" alt="Community resilience building" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7618.JPG" alt="Community resilience building" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Resilience Building</h3>
@@ -439,7 +435,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7619.JPG" alt="Disaster preparedness education" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7619.JPG" alt="Disaster preparedness education" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Preparedness Education</h3>
@@ -449,7 +445,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7620.JPG" alt="Community engagement" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7620.JPG" alt="Community engagement" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Community Engagement</h3>
@@ -459,7 +455,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7621.JPG" alt="Flood inspection" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7620.JPG" alt="Flood inspection" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Flood Zone Inspection</h3>
@@ -469,7 +465,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7623.JPG" alt="Community training" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7623.JPG" alt="Community training" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Community Training</h3>
@@ -479,7 +475,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7624.JPG" alt="Sensitization activities" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7624.JPG" alt="Sensitization activities" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Sensitization Activities</h3>
@@ -489,7 +485,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7625.JPG" alt="Community outreach" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7625.JPG" alt="Community outreach" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Community Outreach</h3>
@@ -499,7 +495,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7626.JPG" alt="Disaster awareness" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7626.JPG" alt="Disaster awareness" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Disaster Awareness</h3>
@@ -509,7 +505,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7627.JPG" alt="Community voices" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7627.JPG" alt="Community voices" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Voices from Bwaise</h3>
@@ -519,7 +515,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7628.JPG" alt="Flood resilience" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7628.JPG" alt="Flood resilience" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Building Flood Resilience</h3>
@@ -529,7 +525,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7631.JPG" alt="Conference activities" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7631.JPG" alt="Conference activities" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Conference Activities</h3>
@@ -539,7 +535,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7632.JPG" alt="Community sensitization" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7632.JPG" alt="Community sensitization" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Sensitization &amp; Education</h3>
@@ -549,7 +545,7 @@
             </div>
           </div>
           <div class="gallery-item" data-category="conference">
-            <img src="images/conference/IMG_7633.JPG" alt="Community resilience" />
+            <img loading="lazy" decoding="async" src="images/conference/IMG_7633.JPG" alt="Community resilience" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Community Resilience</h3>
@@ -561,7 +557,7 @@
 
           <!-- Existing gallery items -->
           <div class="gallery-item" data-category="flood-response">
-            <img
+            <img loading="lazy" decoding="async"
               src="images/sli4.jpeg"
               alt="Emergency Flood Response"
             />
@@ -577,7 +573,7 @@
           </div>
 
           <div class="gallery-item" data-category="volunteers">
-            <img src="images/potrait1.jpeg" alt="Volunteers in action" />
+            <img loading="lazy" decoding="async" src="images/potrait1.jpeg" alt="Volunteers in action" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Community Volunteers</h3>
@@ -591,7 +587,7 @@
           </div>
 
           <div class="gallery-item" data-category="environment">
-            <img src="images/potrait2.jpeg" alt="Drainage cleaning" />
+            <img loading="lazy" decoding="async" src="images/potrait2.jpeg" alt="Drainage cleaning" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Drainage Cleaning Campaign</h3>
@@ -605,7 +601,7 @@
           </div>
 
           <div class="gallery-item" data-category="training">
-            <img
+            <img loading="lazy" decoding="async"
               src="images/potrait3.jpeg"
               alt="Disaster preparedness training"
             />
@@ -621,7 +617,7 @@
           </div>
 
           <div class="gallery-item" data-category="community">
-            <img src="images/potrait4.jpeg" alt="Community meeting" />
+            <img loading="lazy" decoding="async" src="images/potrait4.jpeg" alt="Community meeting" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Community Planning Meeting</h3>
@@ -635,7 +631,7 @@
           </div>
 
           <div class="gallery-item" data-category="flood-response">
-            <img src="images/potrait5.jpeg" alt="Flood relief distribution" />
+            <img loading="lazy" decoding="async" src="images/potrait5.jpeg" alt="Flood relief distribution" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Relief Distribution</h3>
@@ -649,7 +645,7 @@
           </div>
 
           <div class="gallery-item" data-category="volunteers">
-            <img src="images/potrait6.jpeg" alt="Youth volunteers" />
+            <img loading="lazy" decoding="async" src="images/potrait6.jpeg" alt="Youth volunteers" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Youth Environmental Champions</h3>
@@ -660,7 +656,7 @@
           </div>
 
           <div class="gallery-item" data-category="training">
-            <img src="images/sli3.jpeg" alt="First aid training" />
+            <img loading="lazy" decoding="async" src="images/sli3.jpeg" alt="First aid training" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>First Aid Training</h3>
@@ -674,7 +670,7 @@
           </div>
 
           <div class="gallery-item" data-category="environment">
-            <img src="images/sli4.jpeg" alt="Tree planting" />
+            <img loading="lazy" decoding="async" src="images/sli4.jpeg" alt="Tree planting" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Tree Planting Initiative</h3>
@@ -685,7 +681,7 @@
           </div>
 
           <div class="gallery-item" data-category="community">
-            <img src="images/sli1.jpeg" alt="Community celebration" />
+            <img loading="lazy" decoding="async" src="images/sli1.jpeg" alt="Community celebration" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Community Achievement Celebration</h3>
@@ -696,7 +692,7 @@
           </div>
 
           <div class="gallery-item" data-category="flood-response">
-            <img src="images/sli2.jpeg" alt="Evacuation exercise" />
+            <img loading="lazy" decoding="async" src="images/sli2.jpeg" alt="Evacuation exercise" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Evacuation Drill</h3>
@@ -710,7 +706,7 @@
           </div>
 
           <div class="gallery-item" data-category="volunteers">
-            <img src="images/sli3.jpeg" alt="Volunteer recognition" />
+            <img loading="lazy" decoding="async" src="images/sli3.jpeg" alt="Volunteer recognition" />
             <div class="gallery-overlay">
               <div class="overlay-content">
                 <h3>Volunteer Recognition</h3>
@@ -733,7 +729,7 @@
         <div class="stories-slider">
           <div class="story-slide">
             <div class="story-image">
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/conference/IMG_7506.JPG"
                 alt="Bwaise flood sensitization conference"
               />
@@ -754,7 +750,7 @@
 
           <div class="story-slide">
             <div class="story-image">
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/conference/IMG_7580.JPG"
                 alt="Major flood response operation"
               />
@@ -778,7 +774,7 @@
 
           <div class="story-slide">
             <div class="story-image">
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/potrait1.jpeg"
                 alt="Training program graduation"
               />
@@ -801,7 +797,7 @@
 
           <div class="story-slide">
             <div class="story-image">
-              <img
+              <img loading="lazy" decoding="async"
                 src="images/potrait2.jpeg"
                 alt="Environmental transformation"
               />
@@ -869,7 +865,7 @@
         <div class="video-grid">
           <div class="video-item">
             <div class="video-thumbnail">
-              <img src="images/sli4.jpeg" alt="Video thumbnail" />
+              <img loading="lazy" decoding="async" src="images/sli4.jpeg" alt="Video thumbnail" />
               <div class="play-button">
                 <span>▶️</span>
               </div>
@@ -890,7 +886,7 @@
 
           <div class="video-item">
             <div class="video-thumbnail">
-              <img src="images/sli1.jpeg" alt="Video thumbnail" />
+              <img loading="lazy" decoding="async" src="images/sli1.jpeg" alt="Video thumbnail" />
               <div class="play-button">
                 <span>▶️</span>
               </div>
@@ -911,7 +907,7 @@
 
           <div class="video-item">
             <div class="video-thumbnail">
-              <img src="images/sli2.jpeg" alt="Video thumbnail" />
+              <img loading="lazy" decoding="async" src="images/sli2.jpeg" alt="Video thumbnail" />
               <div class="play-button">
                 <span>▶️</span>
               </div>
@@ -1068,7 +1064,8 @@
     </section>
 
     <!-- Footer -->
-    <footer class="footer">
+    </main>
+<footer class="footer">
       <div class="container">
         <div class="footer-content">
           <div class="footer-section">
@@ -1269,7 +1266,7 @@
           </svg>
         </button>
         <div class="lightbox-image-container">
-          <img id="lightbox-image" src="" alt="Gallery image" />
+          <img loading="lazy" decoding="async" id="lightbox-image" src="" alt="Gallery image" />
           <div class="lightbox-loading">
             <div class="spinner"></div>
           </div>
@@ -1310,36 +1307,6 @@
         />
       </svg>
     </a>
-
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script src="main.js"></script>
-    <script>
-      (function () {
-        var btn = document.querySelector(".hamburger");
-        var menu = document.querySelector(".nav-menu");
-        if (!btn || !menu) return;
-        btn.addEventListener("click", function (e) {
-          e.stopPropagation();
-          var open = menu.classList.toggle("active");
-          btn.classList.toggle("active", open);
-          document.body.style.overflow = open ? "hidden" : "";
-        });
-        document.addEventListener("click", function (e) {
-          if (!menu.classList.contains("active")) return;
-          if (!menu.contains(e.target) && !btn.contains(e.target)) {
-            menu.classList.remove("active");
-            btn.classList.remove("active");
-            document.body.style.overflow = "";
-          }
-        });
-        menu.querySelectorAll("a").forEach(function (a) {
-          a.addEventListener("click", function () {
-            menu.classList.remove("active");
-            btn.classList.remove("active");
-            document.body.style.overflow = "";
-          });
-        });
-      })();
-    </script>
   </body>
 </html>
