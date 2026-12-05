@@ -5,6 +5,55 @@ document.addEventListener("DOMContentLoaded", function () {
     yearElement.textContent = new Date().getFullYear();
   }
 });
+
+// Mobile Navigation Menu Toggle
+document.addEventListener("DOMContentLoaded", function () {
+  const hamburger = document.querySelector(".hamburger");
+  const navMenu = document.querySelector(".nav-menu");
+  const navLinks = document.querySelectorAll(".nav-link");
+  const body = document.body;
+
+  if (hamburger && navMenu) {
+    // Toggle menu on hamburger click
+    hamburger.addEventListener("click", function (e) {
+      e.stopPropagation();
+      hamburger.classList.toggle("active");
+      navMenu.classList.toggle("active");
+      body.classList.toggle("menu-open");
+    });
+
+    // Close menu when clicking a nav link
+    navLinks.forEach((link) => {
+      link.addEventListener("click", function () {
+        hamburger.classList.remove("active");
+        navMenu.classList.remove("active");
+        body.classList.remove("menu-open");
+      });
+    });
+
+    // Close menu when clicking outside
+    document.addEventListener("click", function (e) {
+      if (
+        !navMenu.contains(e.target) &&
+        !hamburger.contains(e.target) &&
+        navMenu.classList.contains("active")
+      ) {
+        hamburger.classList.remove("active");
+        navMenu.classList.remove("active");
+        body.classList.remove("menu-open");
+      }
+    });
+
+    // Close menu on escape key
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && navMenu.classList.contains("active")) {
+        hamburger.classList.remove("active");
+        navMenu.classList.remove("active");
+        body.classList.remove("menu-open");
+      }
+    });
+  }
+});
 // Initialize Swiper Slider - Exactly like greenmaidcleaners.nl
 document.addEventListener("DOMContentLoaded", function () {
   // Swiper Configuration
